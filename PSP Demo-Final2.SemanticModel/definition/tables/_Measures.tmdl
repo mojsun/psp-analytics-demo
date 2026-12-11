@@ -1,0 +1,133 @@
+table _Measures
+	lineageTag: 45af5830-7e17-4e91-a8ed-d138fafb2ad2
+
+	measure Referrals = COUNTROWS ( fact_patient_journey )
+		formatString: 0
+		lineageTag: 9e6af508-3f22-4d13-8d7f-6c8d4b8c8d25
+
+	measure Enrolled = CALCULATE ( [Referrals], NOT ISBLANK ( fact_patient_journey[enrolment_date] ) )
+		formatString: 0
+		lineageTag: b6fb7a5e-5745-4db9-8a6c-0d62b035427c
+
+	measure 'Benefits Investigated' = CALCULATE ( [Referrals], NOT ISBLANK ( fact_patient_journey[bi_complete_date] ) )
+		formatString: 0
+		lineageTag: b979b9b5-64cf-4e34-9148-0155598fc85d
+
+	measure 'Reimbursement Decisions' = CALCULATE ( [Referrals], KEEPFILTERS ( fact_patient_journey[reimbursement_status] <> "" ) )
+		formatString: 0
+		lineageTag: ce9d6071-f612-4df4-830f-46a25864de26
+
+	measure Approved = CALCULATE ( [Referrals], fact_patient_journey[reimbursement_status] = "Approved" )
+		formatString: 0
+		lineageTag: d20e39de-7451-4f18-a787-6ddcd9e87ca2
+
+	measure Denied = CALCULATE ( [Referrals], fact_patient_journey[reimbursement_status] = "Denied" )
+		formatString: 0
+		lineageTag: 61d5c7a2-5621-4475-93a3-2e78ab2376f0
+
+	measure 'Therapy Starts' = CALCULATE ( [Referrals], NOT ISBLANK ( fact_patient_journey[therapy_start_date] ) )
+		formatString: 0
+		lineageTag: 97921833-b066-4ff1-9633-b1b32ed0375b
+
+	measure 'On Therapy Now' = CALCULATE ( [Referrals], fact_patient_journey[current_stage] = "On Therapy" )
+		formatString: 0
+		lineageTag: b7c01fb3-b4c7-4929-b3f5-19c68cf782e0
+
+	measure 'Funnel Count' =
+			
+			SWITCH (
+			    SELECTEDVALUE ( 'Funnel Stage'[Order] ),
+			    1, [Referrals],
+			    2, [Enrolled],
+			    3, [Benefits Investigated],
+			    4, [Reimbursement Decisions],
+			    5, [Therapy Starts]
+			)
+		formatString: 0
+		lineageTag: 327ba132-0d0f-4a16-aa2a-1ee66cbfcdab
+
+	measure 'Approval Rate %' = DIVIDE ( [Approved], [Reimbursement Decisions] )
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 7be02f3a-11ac-4620-ac1b-aad5a6371e9b
+
+	measure 'Start Rate After Decision %' = DIVIDE ( [Therapy Starts], [Reimbursement Decisions] )
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: d9f2fc50-e1aa-4e91-8221-e8770399b2c3
+
+	measure 'Referral to Start Conversion %' = DIVIDE ( [Therapy Starts], [Referrals] )
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: d6e1c06e-89cf-4eb0-8fa7-4f643a5e1ef5
+
+	measure 'Median Days Referral to Therapy' = MEDIAN ( fact_patient_journey[days_referral_to_therapy] )
+		formatString: 0
+		lineageTag: c8c6c1b4-b603-428d-b4db-add440a3322f
+
+	measure 'Therapy Starts (by Start Date)' =
+			
+			CALCULATE (
+			    [Therapy Starts],
+			    USERELATIONSHIP ( dim_date[date], fact_patient_journey[therapy_start_date] )
+			)
+		formatString: 0
+		lineageTag: f3c94607-9637-426f-969d-599faa698f4a
+
+	measure 'Persistence %' =
+			
+			VAR m = SELECTEDVALUE ( dim_month_offset[month_offset] )
+			VAR snapshot = DATE ( 2026, 11, 30 )
+			VAR eligible =
+			    FILTER (
+			        fact_patient_journey,
+			        NOT ISBLANK ( fact_patient_journey[therapy_start_date] )
+			            && EDATE ( fact_patient_journey[therapy_start_date], m ) <= snapshot
+			    )
+			VAR stillOn =
+			    FILTER (
+			        eligible,
+			        ISBLANK ( fact_patient_journey[discontinuation_date] )
+			            || fact_patient_journey[discontinuation_date]
+			                >= EDATE ( fact_patient_journey[therapy_start_date], m )
+			    )
+			RETURN
+			    DIVIDE ( COUNTROWS ( stillOn ), COUNTROWS ( eligible ) )
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 373b54ce-cabb-4323-bc5f-ce6a45f17456
+
+	measure 'DQ Date Sequence Errors' =
+			
+			COUNTROWS (
+			    FILTER (
+			        fact_patient_journey,
+			        ( NOT ISBLANK ( fact_patient_journey[therapy_start_date] )
+			            && fact_patient_journey[therapy_start_date] < fact_patient_journey[referral_date] )
+			        || ( NOT ISBLANK ( fact_patient_journey[enrolment_date] )
+			            && fact_patient_journey[enrolment_date] < fact_patient_journey[referral_date] )
+			    )
+			) + 0
+		formatString: 0
+		lineageTag: f8b7d902-3a6c-411b-8a78-e940ec006bca
+
+	measure Contacts = COUNTROWS ( fact_case_activity )
+		formatString: 0
+		lineageTag: e3b09ca1-da54-4f00-801c-5a2e4323ab5a
+
+	measure 'Contacts per Patient' = DIVIDE ( [Contacts], [Enrolled] )
+		formatString: 0.0
+		lineageTag: a978a1b8-892f-4bdf-8f16-4ca7e9c23d9d
+
+	measure 'Avg Contact Minutes' = AVERAGE ( fact_case_activity[duration_min] )
+		formatString: 0.0
+		lineageTag: 372134a0-1a84-46d9-8259-019d3186fa91
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"Column1"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_ResultType = Table
+

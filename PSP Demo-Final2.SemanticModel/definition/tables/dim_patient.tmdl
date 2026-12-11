@@ -1,0 +1,74 @@
+table dim_patient
+	lineageTag: b0abe6df-abd3-429d-b39a-44ed1b1e805b
+
+	column patient_id
+		dataType: string
+		lineageTag: 7b7c4bc9-ffc9-448b-8f96-2ebffe11a8fd
+		summarizeBy: none
+		sourceColumn: patient_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column age_band
+		dataType: string
+		lineageTag: 1d1a1b3e-fc8e-4761-b40a-b954f44ff0ee
+		summarizeBy: none
+		sourceColumn: age_band
+
+		annotation SummarizationSetBy = Automatic
+
+	column sex
+		dataType: string
+		lineageTag: fb48a926-5256-447b-bce4-cf1c8d0605f6
+		summarizeBy: none
+		sourceColumn: sex
+
+		annotation SummarizationSetBy = Automatic
+
+	column province
+		dataType: string
+		lineageTag: b5028f02-c759-4938-b864-c72574220baf
+		summarizeBy: none
+		sourceColumn: province
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: string
+		lineageTag: 6f9b34d3-0457-44f2-8a08-08d9d3a2cd00
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column payer_type
+		dataType: string
+		lineageTag: 37df3a66-4dab-4f56-aa0d-6061cbfdf752
+		summarizeBy: none
+		sourceColumn: payer_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column referral_source
+		dataType: string
+		lineageTag: 25b0789c-3dd6-43e4-a64a-8e49b8143c19
+		summarizeBy: none
+		sourceColumn: referral_source
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_patient = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\26lc10\Desktop\MMA\pspsync\psp-demo\psp-demo\data\dim_patient.csv"),[Delimiter=",", Columns=7, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}, {"Column2", type text}, {"Column3", type text}, {"Column4", type text}, {"Column5", type text}, {"Column6", type text}, {"Column7", type text}}),
+				    #"Promoted Headers" = Table.PromoteHeaders(#"Changed Type", [PromoteAllScalars=true]),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Promoted Headers",{{"patient_id", type text}, {"age_band", type text}, {"sex", type text}, {"province", type text}, {"region", type text}, {"payer_type", type text}, {"referral_source", type text}})
+				in
+				    #"Changed Type1"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,176 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "344a4562a151860edbc7",
+  "position": {
+    "x": 10.394431554524362,
+    "y": 29.698375870069604,
+    "z": 0,
+    "height": 423.20185614849186,
+    "width": 629.60556844547557,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_month_offset"
+                    }
+                  },
+                  "Property": "month_offset"
+                }
+              },
+              "queryRef": "dim_month_offset.month_offset",
+              "nativeQueryRef": "month_offset",
+              "active": true
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_program"
+                    }
+                  },
+                  "Property": "program_name"
+                }
+              },
+              "queryRef": "dim_program.program_name",
+              "nativeQueryRef": "program_name"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Persistence %"
+                }
+              },
+              "queryRef": "_Measures.Persistence %",
+              "nativeQueryRef": "Persistence %"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_Measures"
+                  }
+                },
+                "Property": "Persistence %"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "categoryAxis": [
+        {
+          "properties": {
+            "axisType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Categorical'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'How long do patients stay on therapy?'"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "548df3d3d6c2f378454e",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_month_offset"
+              }
+            },
+            "Property": "month_offset"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "eb389f73b3251f760267",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Persistence %"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "c83cb49832f6007cdb70",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_program"
+              }
+            },
+            "Property": "program_name"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}

@@ -1,0 +1,228 @@
+table fact_patient_journey
+	lineageTag: 161f35a4-be98-41d6-aa87-19d48a025076
+
+	column patient_id
+		dataType: string
+		lineageTag: 1708fb57-34bb-4990-b672-d8b14f1bdbf7
+		summarizeBy: none
+		sourceColumn: patient_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column program_id
+		dataType: string
+		lineageTag: d916d537-9aa7-4aff-8b89-a2260380751a
+		summarizeBy: none
+		sourceColumn: program_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column case_manager_id
+		dataType: string
+		lineageTag: 5eee526d-ba9e-464d-aed3-2230c547cd0b
+		summarizeBy: none
+		sourceColumn: case_manager_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column referral_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 6ec89abd-e2c5-4ee7-a583-2a58458a434f
+		summarizeBy: none
+		sourceColumn: referral_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column enrolment_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: f9159959-122e-4b60-92f7-bd20a72c2711
+		summarizeBy: none
+		sourceColumn: enrolment_date
+
+		variation Variation
+			isDefault
+			relationship: a94369f0-030b-4e03-9970-539277d320ca
+			defaultHierarchy: LocalDateTable_825b43a4-2f66-4b9f-b304-8ca626317e6e.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column bi_complete_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 8a74f562-b213-4c7c-9f90-e015f526e64c
+		summarizeBy: none
+		sourceColumn: bi_complete_date
+
+		variation Variation
+			isDefault
+			relationship: ba5c8500-575c-4ab9-9d0a-0f78fa5b2e27
+			defaultHierarchy: LocalDateTable_f6134eb9-73ea-41be-840a-4be5edd2af16.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column reimbursement_decision_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 414a2ed6-ac8d-4e68-aa13-47aae78b2264
+		summarizeBy: none
+		sourceColumn: reimbursement_decision_date
+
+		variation Variation
+			isDefault
+			relationship: 424fdbda-9c02-48ae-be17-c72b47f28c57
+			defaultHierarchy: LocalDateTable_9799a6e7-0b40-4895-a8c7-0f72bab63ecb.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column reimbursement_status
+		dataType: string
+		lineageTag: b05f10ed-c92e-43a0-9b4e-c0ff743df182
+		summarizeBy: none
+		sourceColumn: reimbursement_status
+
+		annotation SummarizationSetBy = Automatic
+
+	column appealed
+		dataType: int64
+		formatString: 0
+		lineageTag: 5f996ddc-39b8-4245-9dd4-6517da59ca56
+		summarizeBy: sum
+		sourceColumn: appealed
+
+		annotation SummarizationSetBy = Automatic
+
+	column copay_support
+		dataType: int64
+		formatString: 0
+		lineageTag: 5e1f3fba-b858-4206-aac6-fb0f5d9c1ce4
+		summarizeBy: sum
+		sourceColumn: copay_support
+
+		annotation SummarizationSetBy = Automatic
+
+	column bridge_supply
+		dataType: int64
+		formatString: 0
+		lineageTag: e5b680bc-a885-460f-b56c-69bec8817d29
+		summarizeBy: sum
+		sourceColumn: bridge_supply
+
+		annotation SummarizationSetBy = Automatic
+
+	column therapy_start_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 73e46b48-484c-4bba-9142-e567c39deafb
+		summarizeBy: none
+		sourceColumn: therapy_start_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column discontinuation_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: c98cec55-5a6b-4ef2-895e-445c2a793061
+		summarizeBy: none
+		sourceColumn: discontinuation_date
+
+		variation Variation
+			isDefault
+			relationship: 96dfcd5a-3213-4ee8-b054-9e16e250e720
+			defaultHierarchy: LocalDateTable_c5d122a9-03d0-4693-a0ec-b60050ab0a7e.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column discontinuation_reason
+		dataType: string
+		lineageTag: 928bb4a4-f536-42c1-92c8-a230ea795ab7
+		summarizeBy: none
+		sourceColumn: discontinuation_reason
+
+		annotation SummarizationSetBy = Automatic
+
+	column current_stage
+		dataType: string
+		lineageTag: 4e2f186a-8fd1-46d1-aefe-8820d189b24a
+		summarizeBy: none
+		sourceColumn: current_stage
+
+		annotation SummarizationSetBy = Automatic
+
+	column days_referral_to_enrolment
+		dataType: int64
+		formatString: 0
+		lineageTag: fc966254-f135-41f0-9ac3-9f6e9d547590
+		summarizeBy: sum
+		sourceColumn: days_referral_to_enrolment
+
+		annotation SummarizationSetBy = Automatic
+
+	column days_enrolment_to_decision
+		dataType: int64
+		formatString: 0
+		lineageTag: df9482be-10ee-4483-aa97-8230afb10da3
+		summarizeBy: sum
+		sourceColumn: days_enrolment_to_decision
+
+		annotation SummarizationSetBy = Automatic
+
+	column days_referral_to_therapy
+		dataType: int64
+		formatString: 0
+		lineageTag: 41e5b4ac-07e4-4ec7-ad69-067e975aed6d
+		summarizeBy: sum
+		sourceColumn: days_referral_to_therapy
+
+		annotation SummarizationSetBy = Automatic
+
+	column days_on_therapy
+		dataType: int64
+		formatString: 0
+		lineageTag: 98577786-376b-48c4-88ea-a33312af1666
+		summarizeBy: sum
+		sourceColumn: days_on_therapy
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Support Type' =
+			
+			SWITCH (
+			    TRUE (),
+			    fact_patient_journey[copay_support] = 1, "Copay support",
+			    fact_patient_journey[bridge_supply] = 1, "Bridge supply",
+			    fact_patient_journey[reimbursement_status] = "", "Not decided",
+			    "No support"
+			)
+		lineageTag: d103a9d7-bd00-418c-a8b7-92cb0d32c44a
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_patient_journey = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\26lc10\Desktop\MMA\pspsync\psp-demo\psp-demo\data\fact_patient_journey.csv"),[Delimiter=",", Columns=19, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"patient_id", type text}, {"program_id", type text}, {"case_manager_id", type text}, {"referral_date", type date}, {"enrolment_date", type date}, {"bi_complete_date", type date}, {"reimbursement_decision_date", type date}, {"reimbursement_status", type text}, {"appealed", Int64.Type}, {"copay_support", Int64.Type}, {"bridge_supply", Int64.Type}, {"therapy_start_date", type date}, {"discontinuation_date", type date}, {"discontinuation_reason", type text}, {"current_stage", type text}, {"days_referral_to_enrolment", Int64.Type}, {"days_enrolment_to_decision", Int64.Type}, {"days_referral_to_therapy", Int64.Type}, {"days_on_therapy", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

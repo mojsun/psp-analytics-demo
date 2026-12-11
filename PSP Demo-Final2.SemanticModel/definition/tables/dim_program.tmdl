@@ -1,0 +1,66 @@
+table dim_program
+	lineageTag: a01e9be2-da6b-4bc6-8e58-89fc6921410a
+
+	column program_id
+		dataType: string
+		lineageTag: a4e3cddf-d5bb-49f1-bf00-e3f2a2683d12
+		summarizeBy: none
+		sourceColumn: program_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column program_name
+		dataType: string
+		lineageTag: 0033792d-12dd-467e-919b-e5e2ecfc2d18
+		summarizeBy: none
+		sourceColumn: program_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column drug_name
+		dataType: string
+		lineageTag: 036f0a4c-48e3-4d05-8f7b-eab7532fc703
+		summarizeBy: none
+		sourceColumn: drug_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column therapeutic_area
+		dataType: string
+		lineageTag: 70a400d7-162f-43ca-828e-ac09a3f471d5
+		summarizeBy: none
+		sourceColumn: therapeutic_area
+
+		annotation SummarizationSetBy = Automatic
+
+	column manufacturer
+		dataType: string
+		lineageTag: fce2966b-c673-4c1a-979c-653fd21c84f2
+		summarizeBy: none
+		sourceColumn: manufacturer
+
+		annotation SummarizationSetBy = Automatic
+
+	column annual_therapy_cost
+		dataType: int64
+		formatString: 0
+		lineageTag: 3bf8ade7-18ca-4e56-9ecd-8db711c91906
+		summarizeBy: none
+		sourceColumn: annual_therapy_cost
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_program = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\26lc10\Desktop\MMA\pspsync\psp-demo\psp-demo\data\dim_program.csv"),[Delimiter=",", Columns=6, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"program_id", type text}, {"program_name", type text}, {"drug_name", type text}, {"therapeutic_area", type text}, {"manufacturer", type text}, {"annual_therapy_cost", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

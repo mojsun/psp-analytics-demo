@@ -1,0 +1,32 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-CA
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["fact_patient_journey","fact_case_activity","dim_program","dim_patient","dim_month_offset","dim_date","dim_case_manager","_Measures"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table fact_patient_journey
+ref table DateTableTemplate_54da1c20-0560-4e27-a6ff-0d19fc36854a
+ref table LocalDateTable_825b43a4-2f66-4b9f-b304-8ca626317e6e
+ref table LocalDateTable_f6134eb9-73ea-41be-840a-4be5edd2af16
+ref table LocalDateTable_9799a6e7-0b40-4895-a8c7-0f72bab63ecb
+ref table LocalDateTable_c5d122a9-03d0-4693-a0ec-b60050ab0a7e
+ref table fact_case_activity
+ref table dim_program
+ref table dim_patient
+ref table dim_month_offset
+ref table dim_date
+ref table dim_case_manager
+ref table 'Funnel Stage'
+ref table _Measures
+
+ref cultureInfo en-US
+

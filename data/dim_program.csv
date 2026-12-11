@@ -1,0 +1,5 @@
+program_id,program_name,drug_name,therapeutic_area,manufacturer,annual_therapy_cost
+P01,ClearPath Support,Zentravex,Dermatology,Northwind Pharma,24000
+P02,MoveWell Connect,Orbiluma,Rheumatology,Northwind Pharma,31000
+P03,BreatheEasy Care,Pulmeria,Respiratory,Aurora Biologics,18000
+P04,RareBridge Access,Raxoven,Rare Disease,Aurora Biologics,210000

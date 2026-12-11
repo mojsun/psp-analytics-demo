@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "PSP Demo-Final2"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "23e76959-21cd-4168-8dd7-68c69ce068fa"
+  }
+}

@@ -1,0 +1,38 @@
+table 'Funnel Stage'
+	lineageTag: 2d91f550-3d44-42b7-b8af-88764a50b99a
+
+	column Stage
+		lineageTag: 5609c3fe-0df2-4a98-9011-1ce49f3bd7f5
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Stage]
+		sortByColumn: Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Order
+		formatString: 0
+		lineageTag: 858f6861-ad94-4c64-89df-5e6a6f72ae8e
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Order]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Funnel Stage' = calculated
+		mode: import
+		source =
+				
+				DATATABLE (
+				    "Stage", STRING, "Order", INTEGER,
+				    {
+				        { "1. Referred", 1 },
+				        { "2. Enrolled", 2 },
+				        { "3. Benefits Investigated", 3 },
+				        { "4. Reimbursement Decided", 4 },
+				        { "5. Therapy Started", 5 }
+				    }
+				)
+
+	annotation PBI_Id = 264c73d41b864e5f8973736359e359f8
+

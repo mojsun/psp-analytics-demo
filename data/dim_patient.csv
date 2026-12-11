@@ -1,0 +1,2001 @@
+patient_id,age_band,sex,province,region,payer_type,referral_source
+PT00001,50-64,F,AB,West,Both,Clinic Nurse
+PT00002,35-49,F,QC,Quebec,Private,Pharmacy
+PT00003,65+,M,AB,West,None,Specialist
+PT00004,35-49,F,BC,West,Public,Specialist
+PT00005,50-64,F,ON,Ontario,Private,Clinic Nurse
+PT00006,35-49,F,NB,Atlantic,Both,Clinic Nurse
+PT00007,50-64,M,AB,West,Public,Specialist
+PT00008,18-34,M,AB,West,Private,Pharmacy
+PT00009,18-34,M,ON,Ontario,Private,Pharmacy
+PT00010,50-64,M,QC,Quebec,Public,Clinic Nurse
+PT00011,35-49,M,ON,Ontario,Private,Self
+PT00012,18-34,M,SK,West,Private,Clinic Nurse
+PT00013,65+,F,BC,West,Private,Clinic Nurse
+PT00014,18-34,M,AB,West,Private,Specialist
+PT00015,50-64,F,QC,Quebec,Private,Specialist
+PT00016,50-64,F,ON,Ontario,Public,Specialist
+PT00017,35-49,F,QC,Quebec,Private,Clinic Nurse
+PT00018,35-49,M,ON,Ontario,Private,Clinic Nurse
+PT00019,18-34,M,AB,West,Public,Specialist
+PT00020,50-64,M,BC,West,Private,Clinic Nurse
+PT00021,35-49,M,AB,West,Public,Specialist
+PT00022,35-49,M,ON,Ontario,Private,Specialist
+PT00023,35-49,F,NB,Atlantic,Private,Pharmacy
+PT00024,65+,M,MB,West,Private,Specialist
+PT00025,65+,M,AB,West,Private,Specialist
+PT00026,65+,M,ON,Ontario,Private,Specialist
+PT00027,50-64,F,QC,Quebec,Both,Specialist
+PT00028,50-64,F,ON,Ontario,Private,Clinic Nurse
+PT00029,50-64,M,ON,Ontario,Public,Self
+PT00030,65+,F,BC,West,Public,Clinic Nurse
+PT00031,50-64,F,BC,West,Private,Clinic Nurse
+PT00032,35-49,F,NS,Atlantic,Public,Specialist
+PT00033,50-64,F,ON,Ontario,Private,Clinic Nurse
+PT00034,50-64,F,ON,Ontario,Private,Specialist
+PT00035,18-34,M,QC,Quebec,Private,Specialist
+PT00036,35-49,M,ON,Ontario,Both,Pharmacy
+PT00037,35-49,M,ON,Ontario,None,Specialist
+PT00038,65+,F,QC,Quebec,Private,Specialist
+PT00039,35-49,F,ON,Ontario,Public,Specialist
+PT00040,65+,F,BC,West,Public,Pharmacy
+PT00041,35-49,F,QC,Quebec,Private,Specialist
+PT00042,50-64,F,AB,West,Both,Specialist
+PT00043,18-34,M,BC,West,Public,Pharmacy
+PT00044,65+,M,ON,Ontario,None,Specialist
+PT00045,50-64,F,AB,West,None,Pharmacy
+PT00046,35-49,F,AB,West,Private,Specialist
+PT00047,35-49,F,ON,Ontario,Private,Clinic Nurse
+PT00048,35-49,F,ON,Ontario,Public,Self
+PT00049,35-49,F,BC,West,Private,Specialist
+PT00050,50-64,F,ON,Ontario,Private,Clinic Nurse
+PT00051,65+,F,ON,Ontario,None,Specialist
+PT00052,50-64,F,ON,Ontario,Private,Clinic Nurse
+PT00053,50-64,M,AB,West,Private,Pharmacy
+PT00054,35-49,F,BC,West,Both,Clinic Nurse
+PT00055,65+,F,BC,West,Private,Pharmacy
+PT00056,65+,F,AB,West,Private,Clinic Nurse
+PT00057,35-49,F,QC,Quebec,None,Clinic Nurse
+PT00058,65+,M,QC,Quebec,Private,Specialist
+PT00059,35-49,M,ON,Ontario,Private,Clinic Nurse
+PT00060,65+,M,ON,Ontario,Private,Pharmacy
+PT00061,65+,M,BC,West,None,Clinic Nurse
+PT00062,50-64,F,QC,Quebec,Private,Specialist
+PT00063,18-34,F,QC,Quebec,Public,Specialist
+PT00064,50-64,F,AB,West,Private,Clinic Nurse
+PT00065,18-34,F,BC,West,Private,Pharmacy
+PT00066,50-64,M,QC,Quebec,None,Specialist
+PT00067,35-49,F,QC,Quebec,Public,Specialist
+PT00068,50-64,F,ON,Ontario,None,Specialist
+PT00069,65+,F,ON,Ontario,Private,Specialist
+PT00070,35-49,F,QC,Quebec,Public,Self
+PT00071,35-49,M,ON,Ontario,Both,Specialist
+PT00072,50-64,F,QC,Quebec,Private,Specialist
+PT00073,35-49,F,AB,West,Private,Specialist
+PT00074,18-34,F,ON,Ontario,Both,Specialist
+PT00075,18-34,M,ON,Ontario,Private,Self
+PT00076,35-49,F,ON,Ontario,Public,Specialist
+PT00077,50-64,M,ON,Ontario,None,Specialist
+PT00078,50-64,F,BC,West,Private,Specialist
+PT00079,18-34,F,QC,Quebec,Private,Self
+PT00080,35-49,M,AB,West,Private,Self
+PT00081,35-49,F,BC,West,Private,Specialist
+PT00082,35-49,F,QC,Quebec,Private,Clinic Nurse
+PT00083,50-64,M,AB,West,Public,Specialist
+PT00084,35-49,F,ON,Ontario,Private,Clinic Nurse
+PT00085,50-64,F,ON,Ontario,Public,Specialist
+PT00086,65+,M,ON,Ontario,Private,Pharmacy
+PT00087,50-64,F,BC,West,Private,Pharmacy
+PT00088,50-64,F,QC,Quebec,Private,Specialist
+PT00089,18-34,F,ON,Ontario,Public,Specialist
+PT00090,18-34,M,QC,Quebec,Private,Specialist
+PT00091,18-34,F,ON,Ontario,Private,Specialist
+PT00092,50-64,F,BC,West,Both,Specialist
+PT00093,65+,M,QC,Quebec,Public,Specialist
+PT00094,35-49,M,ON,Ontario,Private,Self
+PT00095,35-49,M,ON,Ontario,None,Specialist
+PT00096,35-49,F,BC,West,Private,Pharmacy
+PT00097,50-64,F,ON,Ontario,Private,Specialist
+PT00098,50-64,F,ON,Ontario,Public,Specialist
+PT00099,50-64,M,ON,Ontario,Private,Specialist
+PT00100,65+,F,NS,Atlantic,Private,Pharmacy
+PT00101,35-49,F,MB,West,Public,Specialist
+PT00102,50-64,F,BC,West,Private,Specialist
+PT00103,50-64,M,ON,Ontario,Both,Clinic Nurse
+PT00104,35-49,M,NS,Atlantic,None,Clinic Nurse
+PT00105,65+,F,AB,West,Public,Clinic Nurse
+PT00106,18-34,M,BC,West,Public,Specialist
+PT00107,50-64,M,QC,Quebec,Public,Specialist
+PT00108,50-64,F,ON,Ontario,None,Pharmacy
+PT00109,65+,F,ON,Ontario,Private,Clinic Nurse
+PT00110,50-64,M,MB,West,Private,Clinic Nurse
+PT00111,35-49,F,QC,Quebec,Public,Specialist
+PT00112,65+,F,ON,Ontario,Public,Specialist
+PT00113,50-64,F,ON,Ontario,Private,Pharmacy
+PT00114,50-64,M,QC,Quebec,Public,Clinic Nurse
+PT00115,50-64,F,ON,Ontario,Private,Specialist
+PT00116,35-49,M,AB,West,None,Pharmacy
+PT00117,50-64,F,AB,West,Private,Clinic Nurse
+PT00118,65+,F,BC,West,Private,Specialist
+PT00119,35-49,M,QC,Quebec,Private,Specialist
+PT00120,50-64,F,BC,West,Private,Clinic Nurse
+PT00121,65+,F,QC,Quebec,Private,Specialist
+PT00122,65+,F,BC,West,Private,Clinic Nurse
+PT00123,65+,M,ON,Ontario,Private,Clinic Nurse
+PT00124,35-49,F,QC,Quebec,Private,Specialist
+PT00125,65+,F,ON,Ontario,Private,Pharmacy
+PT00126,18-34,F,QC,Quebec,Private,Specialist
+PT00127,50-64,F,ON,Ontario,Private,Specialist
+PT00128,35-49,F,ON,Ontario,Private,Clinic Nurse
+PT00129,65+,F,ON,Ontario,Private,Clinic Nurse
+PT00130,65+,F,QC,Quebec,Private,Specialist
+PT00131,50-64,F,ON,Ontario,Private,Clinic Nurse
+PT00132,50-64,M,SK,West,Public,Pharmacy
+PT00133,35-49,M,QC,Quebec,None,Pharmacy
+PT00134,50-64,F,ON,Ontario,None,Pharmacy
+PT00135,50-64,F,QC,Quebec,Public,Specialist
+PT00136,18-34,F,ON,Ontario,Public,Specialist
+PT00137,50-64,M,NS,Atlantic,Private,Clinic Nurse
+PT00138,65+,F,QC,Quebec,Public,Specialist
+PT00139,50-64,F,AB,West,Public,Clinic Nurse
+PT00140,65+,F,ON,Ontario,Both,Specialist
+PT00141,35-49,F,QC,Quebec,Both,Specialist
+PT00142,50-64,F,QC,Quebec,Private,Specialist
+PT00143,18-34,F,SK,West,Public,Specialist
+PT00144,35-49,M,QC,Quebec,Both,Specialist
+PT00145,35-49,M,QC,Quebec,Private,Clinic Nurse
+PT00146,35-49,M,ON,Ontario,None,Clinic Nurse
+PT00147,18-34,M,ON,Ontario,Private,Specialist
+PT00148,50-64,F,QC,Quebec,None,Specialist
+PT00149,35-49,M,QC,Quebec,Public,Pharmacy
+PT00150,35-49,M,ON,Ontario,Private,Specialist
+PT00151,35-49,M,AB,West,Public,Specialist
+PT00152,50-64,M,MB,West,Private,Specialist
+PT00153,35-49,F,ON,Ontario,Public,Clinic Nurse
+PT00154,35-49,F,QC,Quebec,Both,Pharmacy
+PT00155,50-64,F,ON,Ontario,Public,Clinic Nurse
+PT00156,18-34,F,BC,West,Both,Self
+PT00157,65+,F,ON,Ontario,Private,Pharmacy
+PT00158,18-34,F,BC,West,Private,Specialist
+PT00159,35-49,F,BC,West,Private,Specialist
+PT00160,35-49,M,AB,West,Private,Specialist
+PT00161,50-64,M,ON,Ontario,Private,Specialist
+PT00162,35-49,M,SK,West,Private,Clinic Nurse
+PT00163,65+,F,ON,Ontario,Private,Specialist
+PT00164,35-49,M,ON,Ontario,Private,Specialist
+PT00165,50-64,M,QC,Quebec,Both,Specialist
+PT00166,35-49,M,ON,Ontario,Private,Clinic Nurse
+PT00167,18-34,M,AB,West,Both,Clinic Nurse
+PT00168,35-49,F,AB,West,Private,Self
+PT00169,50-64,F,ON,Ontario,Private,Specialist
+PT00170,35-49,M,NS,Atlantic,Public,Specialist
+PT00171,65+,M,ON,Ontario,Private,Self
+PT00172,50-64,F,QC,Quebec,Private,Clinic Nurse
+PT00173,65+,F,ON,Ontario,Public,Clinic Nurse
+PT00174,35-49,F,SK,West,Private,Specialist
+PT00175,50-64,F,ON,Ontario,Private,Specialist
+PT00176,50-64,M,ON,Ontario,Public,Pharmacy
+PT00177,50-64,M,QC,Quebec,Private,Clinic Nurse
+PT00178,65+,F,NB,Atlantic,Both,Clinic Nurse
+PT00179,50-64,F,MB,West,Private,Specialist
+PT00180,65+,F,BC,West,None,Specialist
+PT00181,50-64,F,MB,West,Both,Specialist
+PT00182,18-34,F,MB,West,None,Clinic Nurse
+PT00183,50-64,M,QC,Quebec,Both,Specialist
+PT00184,50-64,M,ON,Ontario,Private,Specialist
+PT00185,65+,F,AB,West,Public,Specialist
+PT00186,65+,M,BC,West,Private,Pharmacy
+PT00187,18-34,M,ON,Ontario,Both,Specialist
+PT00188,18-34,F,ON,Ontario,Public,Specialist
+PT00189,18-34,M,BC,West,Private,Clinic Nurse
+PT00190,50-64,M,ON,Ontario,None,Pharmacy
+PT00191,18-34,M,SK,West,Private,Clinic Nurse
+PT00192,50-64,F,ON,Ontario,Public,Pharmacy
+PT00193,50-64,F,ON,Ontario,Public,Specialist
+PT00194,65+,F,AB,West,Private,Pharmacy
+PT00195,35-49,F,ON,Ontario,Public,Pharmacy
+PT00196,50-64,F,ON,Ontario,Both,Specialist
+PT00197,18-34,M,QC,Quebec,Private,Clinic Nurse
+PT00198,65+,F,MB,West,Public,Specialist
+PT00199,18-34,F,ON,Ontario,Private,Specialist
+PT00200,18-34,M,ON,Ontario,Public,Specialist
+PT00201,35-49,F,AB,West,Private,Specialist
+PT00202,65+,F,NB,Atlantic,None,Self
+PT00203,18-34,F,QC,Quebec,Both,Specialist
+PT00204,50-64,F,ON,Ontario,Private,Clinic Nurse
+PT00205,50-64,F,ON,Ontario,Private,Specialist
+PT00206,50-64,M,ON,Ontario,Public,Specialist
+PT00207,35-49,F,ON,Ontario,Public,Specialist
+PT00208,18-34,F,BC,West,Private,Specialist
+PT00209,35-49,F,ON,Ontario,Private,Clinic Nurse
+PT00210,35-49,M,QC,Quebec,Private,Self
+PT00211,50-64,F,BC,West,None,Specialist
+PT00212,35-49,M,QC,Quebec,Private,Self
+PT00213,35-49,F,ON,Ontario,Both,Clinic Nurse
+PT00214,18-34,M,AB,West,Public,Clinic Nurse
+PT00215,50-64,F,BC,West,None,Specialist
+PT00216,35-49,F,BC,West,Private,Specialist
+PT00217,50-64,F,ON,Ontario,Private,Pharmacy
+PT00218,18-34,M,ON,Ontario,None,Clinic Nurse
+PT00219,65+,F,SK,West,None,Specialist
+PT00220,50-64,F,QC,Quebec,Private,Pharmacy
+PT00221,35-49,F,ON,Ontario,Private,Specialist
+PT00222,18-34,F,QC,Quebec,Private,Clinic Nurse
+PT00223,35-49,M,BC,West,Private,Specialist
+PT00224,18-34,F,NS,Atlantic,Private,Pharmacy
+PT00225,35-49,F,ON,Ontario,Both,Specialist
+PT00226,65+,F,SK,West,Private,Specialist
+PT00227,50-64,F,ON,Ontario,Public,Clinic Nurse
+PT00228,18-34,F,QC,Quebec,Private,Specialist
+PT00229,50-64,F,BC,West,Private,Pharmacy
+PT00230,35-49,F,ON,Ontario,Public,Clinic Nurse
+PT00231,65+,M,ON,Ontario,Private,Specialist
+PT00232,18-34,F,QC,Quebec,Public,Specialist
+PT00233,50-64,M,NS,Atlantic,Private,Pharmacy
+PT00234,50-64,F,QC,Quebec,None,Clinic Nurse
+PT00235,18-34,F,SK,West,Public,Pharmacy
+PT00236,18-34,F,AB,West,Both,Specialist
+PT00237,35-49,F,QC,Quebec,Private,Pharmacy
+PT00238,65+,M,AB,West,Private,Specialist
+PT00239,50-64,M,ON,Ontario,Private,Clinic Nurse
+PT00240,50-64,M,ON,Ontario,Public,Specialist
+PT00241,50-64,M,AB,West,Private,Specialist
+PT00242,65+,F,AB,West,Private,Self
+PT00243,35-49,F,ON,Ontario,Private,Self
+PT00244,50-64,M,QC,Quebec,Private,Specialist
+PT00245,50-64,F,QC,Quebec,Private,Pharmacy
+PT00246,35-49,F,AB,West,Private,Specialist
+PT00247,65+,M,QC,Quebec,Private,Specialist
+PT00248,18-34,M,QC,Quebec,Public,Specialist
+PT00249,35-49,M,ON,Ontario,Private,Specialist
+PT00250,65+,F,QC,Quebec,Private,Specialist
+PT00251,35-49,M,BC,West,Public,Specialist
+PT00252,18-34,F,AB,West,Public,Specialist
+PT00253,35-49,F,QC,Quebec,Private,Clinic Nurse
+PT00254,50-64,F,ON,Ontario,Public,Pharmacy
+PT00255,65+,M,ON,Ontario,None,Clinic Nurse
+PT00256,18-34,M,BC,West,Public,Specialist
+PT00257,18-34,M,AB,West,None,Clinic Nurse
+PT00258,35-49,F,ON,Ontario,Both,Specialist
+PT00259,65+,F,ON,Ontario,Private,Clinic Nurse
+PT00260,35-49,F,QC,Quebec,Private,Clinic Nurse
+PT00261,65+,M,ON,Ontario,Public,Specialist
+PT00262,65+,F,AB,West,None,Specialist
+PT00263,35-49,F,ON,Ontario,Private,Pharmacy
+PT00264,65+,M,ON,Ontario,Private,Pharmacy
+PT00265,50-64,F,SK,West,Public,Clinic Nurse
+PT00266,50-64,M,ON,Ontario,Private,Self
+PT00267,35-49,F,ON,Ontario,Public,Pharmacy
+PT00268,65+,M,ON,Ontario,Public,Specialist
+PT00269,65+,F,ON,Ontario,Public,Clinic Nurse
+PT00270,50-64,F,ON,Ontario,Both,Specialist
+PT00271,65+,F,ON,Ontario,Public,Specialist
+PT00272,35-49,F,ON,Ontario,Public,Specialist
+PT00273,65+,M,ON,Ontario,Public,Self
+PT00274,65+,F,QC,Quebec,Both,Clinic Nurse
+PT00275,35-49,F,BC,West,Both,Specialist
+PT00276,18-34,M,QC,Quebec,Private,Specialist
+PT00277,35-49,F,ON,Ontario,Public,Specialist
+PT00278,65+,M,QC,Quebec,Private,Clinic Nurse
+PT00279,35-49,M,MB,West,Both,Pharmacy
+PT00280,50-64,F,AB,West,Public,Specialist
+PT00281,18-34,M,ON,Ontario,Private,Specialist
+PT00282,35-49,F,ON,Ontario,Private,Clinic Nurse
+PT00283,50-64,F,ON,Ontario,Private,Specialist
+PT00284,18-34,F,ON,Ontario,Public,Specialist
+PT00285,65+,M,QC,Quebec,Private,Specialist
+PT00286,18-34,M,QC,Quebec,Private,Specialist
+PT00287,65+,F,ON,Ontario,Both,Specialist
+PT00288,35-49,M,ON,Ontario,Public,Pharmacy
+PT00289,65+,F,QC,Quebec,Private,Specialist
+PT00290,50-64,M,ON,Ontario,Private,Specialist
+PT00291,18-34,M,AB,West,None,Clinic Nurse
+PT00292,18-34,M,ON,Ontario,Public,Pharmacy
+PT00293,18-34,M,SK,West,Public,Specialist
+PT00294,50-64,M,ON,Ontario,Private,Specialist
+PT00295,65+,F,AB,West,Private,Clinic Nurse
+PT00296,35-49,M,MB,West,Private,Specialist
+PT00297,35-49,M,NB,Atlantic,Public,Clinic Nurse
+PT00298,50-64,M,AB,West,Private,Specialist
+PT00299,50-64,F,AB,West,Private,Specialist
+PT00300,50-64,M,BC,West,Public,Specialist
+PT00301,35-49,F,AB,West,None,Clinic Nurse
+PT00302,50-64,F,ON,Ontario,Public,Specialist
+PT00303,65+,F,QC,Quebec,Private,Specialist
+PT00304,35-49,F,QC,Quebec,Public,Specialist
+PT00305,18-34,M,AB,West,Private,Clinic Nurse
+PT00306,18-34,F,QC,Quebec,Private,Specialist
+PT00307,50-64,M,ON,Ontario,Public,Clinic Nurse
+PT00308,35-49,M,BC,West,Private,Clinic Nurse
+PT00309,65+,F,ON,Ontario,Public,Specialist
+PT00310,50-64,M,ON,Ontario,Both,Self
+PT00311,50-64,F,QC,Quebec,None,Pharmacy
+PT00312,65+,M,QC,Quebec,Private,Specialist
+PT00313,35-49,M,ON,Ontario,Private,Specialist
+PT00314,65+,F,ON,Ontario,Private,Specialist
+PT00315,18-34,M,ON,Ontario,Private,Specialist
+PT00316,50-64,F,ON,Ontario,Private,Specialist
+PT00317,65+,F,ON,Ontario,Private,Pharmacy
+PT00318,50-64,M,BC,West,Public,Pharmacy
+PT00319,65+,F,ON,Ontario,Public,Specialist
+PT00320,35-49,M,NS,Atlantic,None,Specialist
+PT00321,65+,F,SK,West,Private,Specialist
+PT00322,50-64,F,QC,Quebec,Private,Specialist
+PT00323,50-64,M,ON,Ontario,Private,Specialist
+PT00324,18-34,F,QC,Quebec,Private,Pharmacy
+PT00325,35-49,M,AB,West,Private,Pharmacy
+PT00326,50-64,F,BC,West,None,Specialist
+PT00327,18-34,M,AB,West,Private,Clinic Nurse
+PT00328,50-64,M,QC,Quebec,Private,Clinic Nurse
+PT00329,65+,F,BC,West,Public,Pharmacy
+PT00330,65+,F,ON,Ontario,Public,Specialist
+PT00331,18-34,F,BC,West,Public,Specialist
+PT00332,65+,M,ON,Ontario,Private,Clinic Nurse
+PT00333,18-34,F,BC,West,Both,Specialist
+PT00334,35-49,F,AB,West,Private,Clinic Nurse
+PT00335,65+,M,ON,Ontario,Private,Specialist
+PT00336,18-34,F,BC,West,Public,Clinic Nurse
+PT00337,18-34,F,ON,Ontario,Both,Pharmacy
+PT00338,18-34,F,BC,West,Private,Specialist
+PT00339,50-64,F,ON,Ontario,Public,Specialist
+PT00340,65+,M,SK,West,Private,Clinic Nurse
+PT00341,18-34,M,ON,Ontario,Private,Specialist
+PT00342,18-34,M,NS,Atlantic,Private,Clinic Nurse
+PT00343,50-64,M,AB,West,Public,Clinic Nurse
+PT00344,35-49,F,QC,Quebec,Private,Specialist
+PT00345,50-64,F,AB,West,Public,Pharmacy
+PT00346,65+,M,AB,West,Private,Specialist
+PT00347,50-64,M,NS,Atlantic,Both,Clinic Nurse
+PT00348,65+,M,ON,Ontario,Both,Specialist
+PT00349,50-64,F,QC,Quebec,Private,Specialist
+PT00350,65+,M,ON,Ontario,Private,Specialist
+PT00351,35-49,M,BC,West,Private,Pharmacy
+PT00352,18-34,M,ON,Ontario,Both,Pharmacy
+PT00353,50-64,M,QC,Quebec,Private,Pharmacy
+PT00354,18-34,F,QC,Quebec,Public,Specialist
+PT00355,65+,F,QC,Quebec,Private,Specialist
+PT00356,50-64,F,QC,Quebec,Both,Clinic Nurse
+PT00357,65+,F,AB,West,Public,Clinic Nurse
+PT00358,35-49,M,AB,West,Public,Specialist
+PT00359,50-64,F,QC,Quebec,None,Pharmacy
+PT00360,50-64,F,QC,Quebec,Private,Specialist
+PT00361,35-49,F,SK,West,Both,Specialist
+PT00362,50-64,M,ON,Ontario,Private,Pharmacy
+PT00363,50-64,F,ON,Ontario,Private,Specialist
+PT00364,65+,F,ON,Ontario,Both,Specialist
+PT00365,50-64,M,BC,West,Public,Clinic Nurse
+PT00366,18-34,F,QC,Quebec,Public,Self
+PT00367,35-49,F,AB,West,Private,Specialist
+PT00368,50-64,F,BC,West,Private,Clinic Nurse
+PT00369,18-34,F,ON,Ontario,Private,Specialist
+PT00370,35-49,M,MB,West,Public,Specialist
+PT00371,35-49,M,AB,West,Private,Specialist
+PT00372,18-34,F,ON,Ontario,Private,Specialist
+PT00373,50-64,M,ON,Ontario,Private,Specialist
+PT00374,18-34,M,ON,Ontario,Private,Specialist
+PT00375,50-64,F,ON,Ontario,Private,Clinic Nurse
+PT00376,18-34,F,ON,Ontario,Private,Clinic Nurse
+PT00377,50-64,F,SK,West,Both,Clinic Nurse
+PT00378,35-49,M,QC,Quebec,Public,Pharmacy
+PT00379,65+,F,ON,Ontario,Private,Specialist
+PT00380,18-34,F,BC,West,Public,Specialist
+PT00381,50-64,M,QC,Quebec,Both,Specialist
+PT00382,35-49,M,SK,West,Private,Clinic Nurse
+PT00383,35-49,M,AB,West,Private,Specialist
+PT00384,35-49,M,QC,Quebec,Private,Specialist
+PT00385,65+,F,ON,Ontario,Private,Specialist
+PT00386,65+,M,NB,Atlantic,Public,Specialist
+PT00387,35-49,F,BC,West,None,Self
+PT00388,18-34,F,NS,Atlantic,Private,Clinic Nurse
+PT00389,50-64,M,ON,Ontario,Public,Specialist
+PT00390,50-64,F,AB,West,Private,Clinic Nurse
+PT00391,35-49,F,BC,West,Public,Clinic Nurse
+PT00392,50-64,M,ON,Ontario,Public,Specialist
+PT00393,50-64,F,QC,Quebec,Private,Specialist
+PT00394,50-64,F,BC,West,Private,Clinic Nurse
+PT00395,35-49,M,ON,Ontario,Public,Specialist
+PT00396,35-49,M,QC,Quebec,None,Specialist
+PT00397,35-49,M,AB,West,Private,Specialist
+PT00398,50-64,F,ON,Ontario,Private,Clinic Nurse
+PT00399,18-34,F,QC,Quebec,Private,Self
+PT00400,50-64,M,QC,Quebec,Public,Clinic Nurse
+PT00401,65+,F,ON,Ontario,Public,Specialist
+PT00402,50-64,F,SK,West,Both,Specialist
+PT00403,18-34,F,AB,West,Public,Clinic Nurse
+PT00404,35-49,F,ON,Ontario,Both,Pharmacy
+PT00405,35-49,F,NB,Atlantic,Both,Pharmacy
+PT00406,50-64,M,MB,West,Private,Pharmacy
+PT00407,65+,M,ON,Ontario,Public,Specialist
+PT00408,35-49,F,AB,West,Private,Clinic Nurse
+PT00409,65+,M,ON,Ontario,Private,Pharmacy
+PT00410,18-34,F,NB,Atlantic,None,Clinic Nurse
+PT00411,35-49,F,BC,West,Public,Clinic Nurse
+PT00412,18-34,M,BC,West,None,Specialist
+PT00413,50-64,F,ON,Ontario,Private,Clinic Nurse
+PT00414,18-34,M,MB,West,Public,Specialist
+PT00415,35-49,F,ON,Ontario,Public,Specialist
+PT00416,50-64,F,ON,Ontario,Private,Pharmacy
+PT00417,50-64,F,ON,Ontario,Private,Pharmacy
+PT00418,18-34,F,AB,West,Public,Pharmacy
+PT00419,18-34,M,ON,Ontario,Private,Specialist
+PT00420,50-64,M,SK,West,None,Specialist
+PT00421,35-49,F,BC,West,Private,Specialist
+PT00422,35-49,F,ON,Ontario,Private,Pharmacy
+PT00423,50-64,M,ON,Ontario,Public,Clinic Nurse
+PT00424,35-49,M,ON,Ontario,Private,Self
+PT00425,50-64,F,QC,Quebec,None,Specialist
+PT00426,35-49,F,AB,West,Public,Clinic Nurse
+PT00427,35-49,F,ON,Ontario,Private,Clinic Nurse
+PT00428,18-34,F,AB,West,Public,Specialist
+PT00429,35-49,F,ON,Ontario,Public,Self
+PT00430,18-34,F,AB,West,Public,Clinic Nurse
+PT00431,35-49,F,SK,West,Both,Specialist
+PT00432,65+,F,AB,West,Public,Specialist
+PT00433,65+,F,BC,West,Public,Pharmacy
+PT00434,35-49,M,AB,West,Private,Clinic Nurse
+PT00435,50-64,M,ON,Ontario,Public,Clinic Nurse
+PT00436,50-64,F,ON,Ontario,None,Clinic Nurse
+PT00437,65+,F,ON,Ontario,Public,Specialist
+PT00438,35-49,F,QC,Quebec,Public,Clinic Nurse
+PT00439,35-49,M,BC,West,Private,Pharmacy
+PT00440,35-49,M,BC,West,Public,Specialist
+PT00441,18-34,F,AB,West,None,Clinic Nurse
+PT00442,35-49,M,ON,Ontario,Private,Specialist
+PT00443,65+,M,BC,West,Private,Specialist
+PT00444,65+,M,ON,Ontario,Public,Specialist
+PT00445,18-34,F,ON,Ontario,Public,Pharmacy
+PT00446,35-49,F,BC,West,Public,Specialist
+PT00447,35-49,M,NB,Atlantic,Private,Specialist
+PT00448,50-64,F,BC,West,Private,Clinic Nurse
+PT00449,50-64,M,ON,Ontario,Public,Specialist
+PT00450,18-34,M,BC,West,Public,Clinic Nurse
+PT00451,65+,F,ON,Ontario,Public,Pharmacy
+PT00452,65+,F,MB,West,Public,Specialist
+PT00453,50-64,F,BC,West,Public,Specialist
+PT00454,50-64,F,ON,Ontario,Both,Self
+PT00455,50-64,M,ON,Ontario,Public,Specialist
+PT00456,35-49,M,ON,Ontario,Public,Specialist
+PT00457,18-34,F,NB,Atlantic,Public,Self
+PT00458,50-64,M,QC,Quebec,Private,Pharmacy
+PT00459,18-34,F,AB,West,Private,Clinic Nurse
+PT00460,65+,M,BC,West,Public,Clinic Nurse
+PT00461,35-49,F,QC,Quebec,Both,Pharmacy
+PT00462,35-49,M,ON,Ontario,Public,Clinic Nurse
+PT00463,35-49,M,NS,Atlantic,Private,Clinic Nurse
+PT00464,65+,F,ON,Ontario,Public,Pharmacy
+PT00465,18-34,F,QC,Quebec,Private,Clinic Nurse
+PT00466,18-34,M,BC,West,Public,Specialist
+PT00467,18-34,F,BC,West,Both,Specialist
+PT00468,50-64,M,NS,Atlantic,Public,Specialist
+PT00469,65+,M,ON,Ontario,Public,Specialist
+PT00470,35-49,M,QC,Quebec,Private,Specialist
+PT00471,65+,F,QC,Quebec,Private,Specialist
+PT00472,35-49,M,QC,Quebec,Both,Pharmacy
+PT00473,50-64,M,ON,Ontario,Public,Specialist
+PT00474,18-34,M,ON,Ontario,Public,Specialist
+PT00475,50-64,F,ON,Ontario,Private,Specialist
+PT00476,50-64,F,ON,Ontario,Private,Specialist
+PT00477,50-64,M,QC,Quebec,Private,Clinic Nurse
+PT00478,35-49,F,BC,West,Private,Specialist
+PT00479,65+,F,BC,West,Private,Specialist
+PT00480,65+,F,QC,Quebec,None,Pharmacy
+PT00481,35-49,M,QC,Quebec,Public,Specialist
+PT00482,50-64,F,ON,Ontario,Private,Specialist
+PT00483,65+,M,QC,Quebec,Private,Pharmacy
+PT00484,35-49,M,ON,Ontario,Private,Clinic Nurse
+PT00485,65+,M,ON,Ontario,Both,Clinic Nurse
+PT00486,35-49,M,QC,Quebec,Private,Pharmacy
+PT00487,50-64,F,QC,Quebec,Public,Pharmacy
+PT00488,18-34,M,ON,Ontario,Both,Specialist
+PT00489,35-49,F,QC,Quebec,Private,Clinic Nurse
+PT00490,50-64,M,QC,Quebec,Public,Clinic Nurse
+PT00491,50-64,F,BC,West,None,Specialist
+PT00492,65+,M,BC,West,Private,Pharmacy
+PT00493,65+,M,BC,West,Private,Specialist
+PT00494,18-34,F,ON,Ontario,None,Pharmacy
+PT00495,35-49,M,AB,West,Both,Clinic Nurse
+PT00496,35-49,F,QC,Quebec,Public,Specialist
+PT00497,35-49,F,QC,Quebec,Public,Specialist
+PT00498,50-64,F,BC,West,Private,Pharmacy
+PT00499,65+,F,ON,Ontario,Both,Clinic Nurse
+PT00500,50-64,M,QC,Quebec,Public,Specialist
+PT00501,18-34,M,BC,West,Private,Specialist
+PT00502,35-49,F,MB,West,Public,Clinic Nurse
+PT00503,50-64,M,SK,West,None,Specialist
+PT00504,35-49,M,QC,Quebec,Both,Clinic Nurse
+PT00505,18-34,M,QC,Quebec,Private,Clinic Nurse
+PT00506,35-49,F,AB,West,Private,Specialist
+PT00507,35-49,M,ON,Ontario,None,Clinic Nurse
+PT00508,35-49,F,AB,West,None,Specialist
+PT00509,50-64,M,QC,Quebec,Public,Pharmacy
+PT00510,35-49,M,ON,Ontario,Public,Pharmacy
+PT00511,50-64,M,ON,Ontario,Private,Specialist
+PT00512,50-64,F,AB,West,Private,Specialist
+PT00513,65+,F,ON,Ontario,Private,Specialist
+PT00514,18-34,M,ON,Ontario,Private,Self
+PT00515,18-34,F,ON,Ontario,Private,Specialist
+PT00516,35-49,F,ON,Ontario,Both,Clinic Nurse
+PT00517,35-49,M,ON,Ontario,Private,Pharmacy
+PT00518,35-49,M,BC,West,Private,Specialist
+PT00519,50-64,F,ON,Ontario,Public,Clinic Nurse
+PT00520,35-49,F,AB,West,Private,Specialist
+PT00521,18-34,M,AB,West,Private,Clinic Nurse
+PT00522,35-49,F,ON,Ontario,Public,Specialist
+PT00523,50-64,F,ON,Ontario,Private,Self
+PT00524,65+,F,QC,Quebec,Public,Specialist
+PT00525,50-64,F,ON,Ontario,None,Specialist
+PT00526,50-64,M,ON,Ontario,Private,Pharmacy
+PT00527,50-64,F,NS,Atlantic,None,Pharmacy
+PT00528,50-64,F,NB,Atlantic,None,Clinic Nurse
+PT00529,35-49,F,AB,West,Both,Clinic Nurse
+PT00530,50-64,F,ON,Ontario,Public,Specialist
+PT00531,50-64,F,BC,West,Public,Clinic Nurse
+PT00532,35-49,M,BC,West,Public,Specialist
+PT00533,50-64,M,ON,Ontario,Public,Specialist
+PT00534,50-64,F,BC,West,Private,Pharmacy
+PT00535,50-64,F,ON,Ontario,None,Clinic Nurse
+PT00536,18-34,F,ON,Ontario,Public,Specialist
+PT00537,50-64,F,QC,Quebec,Both,Specialist
+PT00538,65+,M,ON,Ontario,Private,Pharmacy
+PT00539,18-34,F,ON,Ontario,Private,Specialist
+PT00540,35-49,M,AB,West,Public,Specialist
+PT00541,18-34,M,NB,Atlantic,Public,Specialist
+PT00542,18-34,F,QC,Quebec,Private,Specialist
+PT00543,65+,M,AB,West,Private,Specialist
+PT00544,50-64,F,NB,Atlantic,Private,Self
+PT00545,35-49,F,ON,Ontario,Public,Specialist
+PT00546,35-49,M,QC,Quebec,Private,Specialist
+PT00547,65+,F,QC,Quebec,None,Clinic Nurse
+PT00548,35-49,F,ON,Ontario,Private,Clinic Nurse
+PT00549,50-64,M,AB,West,Private,Clinic Nurse
+PT00550,35-49,F,QC,Quebec,Private,Clinic Nurse
+PT00551,18-34,M,QC,Quebec,Public,Clinic Nurse
+PT00552,50-64,F,ON,Ontario,Public,Clinic Nurse
+PT00553,18-34,M,ON,Ontario,Public,Clinic Nurse
+PT00554,50-64,F,MB,West,None,Clinic Nurse
+PT00555,35-49,F,ON,Ontario,Private,Clinic Nurse
+PT00556,50-64,F,ON,Ontario,Public,Specialist
+PT00557,50-64,M,ON,Ontario,Private,Clinic Nurse
+PT00558,50-64,F,QC,Quebec,Private,Clinic Nurse
+PT00559,18-34,M,QC,Quebec,Private,Specialist
+PT00560,50-64,F,QC,Quebec,Private,Pharmacy
+PT00561,65+,F,ON,Ontario,Public,Specialist
+PT00562,35-49,F,ON,Ontario,Public,Specialist
+PT00563,35-49,F,AB,West,Public,Pharmacy
+PT00564,65+,M,BC,West,Public,Specialist
+PT00565,18-34,F,BC,West,Public,Specialist
+PT00566,50-64,M,BC,West,Private,Specialist
+PT00567,50-64,M,AB,West,Private,Pharmacy
+PT00568,18-34,F,ON,Ontario,Private,Specialist
+PT00569,50-64,M,ON,Ontario,Public,Clinic Nurse
+PT00570,50-64,M,QC,Quebec,None,Clinic Nurse
+PT00571,35-49,M,ON,Ontario,Private,Clinic Nurse
+PT00572,65+,F,AB,West,Public,Pharmacy
+PT00573,18-34,M,QC,Quebec,Public,Pharmacy
+PT00574,35-49,M,AB,West,Both,Specialist
+PT00575,65+,F,AB,West,Public,Self
+PT00576,35-49,M,QC,Quebec,Public,Specialist
+PT00577,65+,F,MB,West,Public,Specialist
+PT00578,18-34,M,QC,Quebec,Both,Specialist
+PT00579,50-64,M,AB,West,Private,Clinic Nurse
+PT00580,18-34,M,ON,Ontario,None,Specialist
+PT00581,50-64,M,QC,Quebec,Private,Clinic Nurse
+PT00582,65+,M,QC,Quebec,Both,Specialist
+PT00583,65+,M,ON,Ontario,Private,Specialist
+PT00584,65+,F,QC,Quebec,Private,Specialist
+PT00585,50-64,F,SK,West,Private,Pharmacy
+PT00586,50-64,F,BC,West,Private,Specialist
+PT00587,50-64,F,ON,Ontario,Private,Specialist
+PT00588,65+,M,ON,Ontario,Private,Specialist
+PT00589,50-64,M,ON,Ontario,Private,Specialist
+PT00590,65+,F,ON,Ontario,Private,Clinic Nurse
+PT00591,35-49,F,SK,West,Public,Specialist
+PT00592,50-64,M,QC,Quebec,Both,Specialist
+PT00593,50-64,F,ON,Ontario,Public,Pharmacy
+PT00594,35-49,M,QC,Quebec,Private,Specialist
+PT00595,35-49,M,ON,Ontario,Private,Specialist
+PT00596,65+,F,ON,Ontario,None,Clinic Nurse
+PT00597,35-49,F,BC,West,Private,Clinic Nurse
+PT00598,35-49,F,BC,West,Private,Clinic Nurse
+PT00599,35-49,F,NB,Atlantic,None,Specialist
+PT00600,35-49,F,BC,West,None,Specialist
+PT00601,50-64,F,QC,Quebec,Private,Specialist
+PT00602,65+,F,AB,West,Public,Specialist
+PT00603,65+,F,MB,West,Private,Specialist
+PT00604,50-64,F,BC,West,Public,Self
+PT00605,50-64,M,NS,Atlantic,Private,Clinic Nurse
+PT00606,35-49,F,AB,West,Private,Specialist
+PT00607,65+,M,AB,West,Public,Specialist
+PT00608,35-49,F,ON,Ontario,Private,Clinic Nurse
+PT00609,18-34,F,BC,West,Public,Specialist
+PT00610,65+,F,QC,Quebec,Private,Specialist
+PT00611,65+,M,QC,Quebec,Both,Specialist
+PT00612,35-49,F,BC,West,Both,Clinic Nurse
+PT00613,50-64,F,NS,Atlantic,Public,Clinic Nurse
+PT00614,35-49,F,NB,Atlantic,Public,Specialist
+PT00615,35-49,M,ON,Ontario,Private,Specialist
+PT00616,35-49,F,BC,West,Public,Clinic Nurse
+PT00617,18-34,F,BC,West,Private,Clinic Nurse
+PT00618,50-64,M,ON,Ontario,Both,Clinic Nurse
+PT00619,35-49,F,ON,Ontario,Both,Specialist
+PT00620,50-64,F,ON,Ontario,None,Clinic Nurse
+PT00621,35-49,M,AB,West,Both,Pharmacy
+PT00622,65+,F,QC,Quebec,None,Clinic Nurse
+PT00623,50-64,F,NB,Atlantic,Private,Specialist
+PT00624,65+,F,QC,Quebec,None,Clinic Nurse
+PT00625,18-34,F,NB,Atlantic,Public,Specialist
+PT00626,50-64,M,QC,Quebec,Private,Specialist
+PT00627,65+,M,AB,West,Public,Specialist
+PT00628,35-49,M,ON,Ontario,Private,Pharmacy
+PT00629,35-49,F,QC,Quebec,Private,Specialist
+PT00630,35-49,M,AB,West,Private,Pharmacy
+PT00631,35-49,M,SK,West,Private,Specialist
+PT00632,35-49,F,AB,West,Public,Specialist
+PT00633,35-49,M,ON,Ontario,Both,Specialist
+PT00634,35-49,M,ON,Ontario,Public,Clinic Nurse
+PT00635,50-64,M,ON,Ontario,Public,Specialist
+PT00636,18-34,F,ON,Ontario,Private,Specialist
+PT00637,35-49,F,BC,West,Private,Specialist
+PT00638,50-64,M,BC,West,Private,Specialist
+PT00639,18-34,M,AB,West,Both,Specialist
+PT00640,35-49,F,AB,West,Private,Specialist
+PT00641,35-49,F,BC,West,Public,Specialist
+PT00642,18-34,M,AB,West,Public,Self
+PT00643,35-49,F,ON,Ontario,Public,Specialist
+PT00644,18-34,F,ON,Ontario,Both,Specialist
+PT00645,35-49,M,BC,West,Private,Specialist
+PT00646,65+,F,AB,West,Both,Specialist
+PT00647,65+,F,ON,Ontario,Public,Clinic Nurse
+PT00648,35-49,F,QC,Quebec,Both,Specialist
+PT00649,35-49,M,BC,West,Public,Specialist
+PT00650,35-49,F,ON,Ontario,Both,Clinic Nurse
+PT00651,65+,M,QC,Quebec,None,Specialist
+PT00652,65+,M,MB,West,Private,Pharmacy
+PT00653,18-34,M,BC,West,Both,Self
+PT00654,18-34,F,ON,Ontario,Public,Specialist
+PT00655,35-49,F,AB,West,Private,Specialist
+PT00656,65+,F,ON,Ontario,None,Specialist
+PT00657,65+,M,AB,West,Private,Specialist
+PT00658,18-34,M,ON,Ontario,Public,Specialist
+PT00659,50-64,M,QC,Quebec,Private,Clinic Nurse
+PT00660,18-34,F,QC,Quebec,Private,Specialist
+PT00661,50-64,F,ON,Ontario,Both,Specialist
+PT00662,65+,M,MB,West,Private,Specialist
+PT00663,35-49,F,ON,Ontario,Private,Self
+PT00664,18-34,M,ON,Ontario,Private,Pharmacy
+PT00665,50-64,F,ON,Ontario,Public,Specialist
+PT00666,35-49,M,BC,West,Both,Clinic Nurse
+PT00667,65+,M,AB,West,Both,Specialist
+PT00668,35-49,F,NB,Atlantic,Private,Clinic Nurse
+PT00669,65+,F,ON,Ontario,Public,Clinic Nurse
+PT00670,35-49,M,QC,Quebec,Private,Pharmacy
+PT00671,18-34,F,ON,Ontario,Public,Specialist
+PT00672,35-49,F,QC,Quebec,Private,Specialist
+PT00673,18-34,F,NB,Atlantic,Private,Self
+PT00674,35-49,F,BC,West,Private,Specialist
+PT00675,50-64,M,QC,Quebec,Public,Specialist
+PT00676,18-34,F,QC,Quebec,Public,Clinic Nurse
+PT00677,18-34,F,SK,West,Private,Clinic Nurse
+PT00678,18-34,M,QC,Quebec,Both,Clinic Nurse
+PT00679,18-34,F,ON,Ontario,Public,Clinic Nurse
+PT00680,65+,F,ON,Ontario,Private,Clinic Nurse
+PT00681,65+,M,ON,Ontario,Both,Specialist
+PT00682,18-34,M,ON,Ontario,Both,Clinic Nurse
+PT00683,50-64,M,ON,Ontario,Private,Clinic Nurse
+PT00684,50-64,M,QC,Quebec,Public,Pharmacy
+PT00685,65+,F,BC,West,Private,Specialist
+PT00686,35-49,F,ON,Ontario,Public,Specialist
+PT00687,35-49,M,QC,Quebec,Private,Clinic Nurse
+PT00688,35-49,M,NS,Atlantic,Public,Specialist
+PT00689,65+,F,AB,West,Private,Specialist
+PT00690,50-64,F,QC,Quebec,Public,Pharmacy
+PT00691,35-49,F,ON,Ontario,None,Specialist
+PT00692,35-49,F,MB,West,Private,Specialist
+PT00693,50-64,M,ON,Ontario,Both,Specialist
+PT00694,65+,M,ON,Ontario,None,Specialist
+PT00695,35-49,F,MB,West,Both,Clinic Nurse
+PT00696,50-64,F,QC,Quebec,Private,Specialist
+PT00697,35-49,F,BC,West,Both,Specialist
+PT00698,35-49,F,QC,Quebec,Private,Specialist
+PT00699,50-64,M,BC,West,Private,Specialist
+PT00700,50-64,F,ON,Ontario,Both,Specialist
+PT00701,65+,F,ON,Ontario,Public,Specialist
+PT00702,35-49,M,ON,Ontario,Public,Specialist
+PT00703,35-49,M,ON,Ontario,Private,Specialist
+PT00704,35-49,F,MB,West,Both,Specialist
+PT00705,18-34,F,ON,Ontario,Public,Specialist
+PT00706,35-49,F,QC,Quebec,Private,Specialist
+PT00707,18-34,F,AB,West,Both,Specialist
+PT00708,35-49,F,AB,West,Private,Specialist
+PT00709,18-34,M,QC,Quebec,Private,Specialist
+PT00710,35-49,F,QC,Quebec,Public,Specialist
+PT00711,65+,F,NB,Atlantic,None,Clinic Nurse
+PT00712,35-49,M,BC,West,Private,Specialist
+PT00713,50-64,F,AB,West,Private,Clinic Nurse
+PT00714,65+,M,MB,West,Private,Clinic Nurse
+PT00715,50-64,M,AB,West,Both,Specialist
+PT00716,35-49,M,ON,Ontario,Private,Specialist
+PT00717,35-49,M,QC,Quebec,Public,Specialist
+PT00718,50-64,M,ON,Ontario,None,Specialist
+PT00719,50-64,M,BC,West,Private,Specialist
+PT00720,18-34,F,NS,Atlantic,Public,Specialist
+PT00721,35-49,F,QC,Quebec,Public,Pharmacy
+PT00722,50-64,F,QC,Quebec,Both,Specialist
+PT00723,35-49,F,ON,Ontario,Private,Clinic Nurse
+PT00724,50-64,F,NS,Atlantic,Private,Clinic Nurse
+PT00725,18-34,F,ON,Ontario,Private,Specialist
+PT00726,35-49,F,ON,Ontario,Public,Pharmacy
+PT00727,65+,F,ON,Ontario,Both,Self
+PT00728,35-49,F,ON,Ontario,Private,Specialist
+PT00729,50-64,M,QC,Quebec,Private,Specialist
+PT00730,35-49,M,QC,Quebec,Both,Specialist
+PT00731,35-49,M,ON,Ontario,Private,Specialist
+PT00732,65+,F,ON,Ontario,Private,Specialist
+PT00733,35-49,M,ON,Ontario,Public,Specialist
+PT00734,35-49,M,ON,Ontario,Private,Specialist
+PT00735,65+,F,ON,Ontario,Private,Clinic Nurse
+PT00736,50-64,M,BC,West,Private,Specialist
+PT00737,50-64,F,ON,Ontario,Private,Specialist
+PT00738,18-34,M,ON,Ontario,Public,Specialist
+PT00739,18-34,M,QC,Quebec,Public,Clinic Nurse
+PT00740,50-64,F,QC,Quebec,Public,Clinic Nurse
+PT00741,35-49,M,ON,Ontario,Private,Specialist
+PT00742,35-49,F,ON,Ontario,Both,Clinic Nurse
+PT00743,50-64,F,AB,West,Private,Specialist
+PT00744,35-49,F,ON,Ontario,Public,Clinic Nurse
+PT00745,18-34,F,QC,Quebec,Private,Clinic Nurse
+PT00746,18-34,F,QC,Quebec,Both,Specialist
+PT00747,35-49,M,ON,Ontario,Private,Clinic Nurse
+PT00748,50-64,F,QC,Quebec,Private,Pharmacy
+PT00749,65+,F,AB,West,Public,Clinic Nurse
+PT00750,18-34,M,AB,West,Private,Specialist
+PT00751,35-49,F,ON,Ontario,Private,Clinic Nurse
+PT00752,50-64,F,ON,Ontario,Public,Specialist
+PT00753,35-49,M,ON,Ontario,Both,Clinic Nurse
+PT00754,50-64,M,QC,Quebec,Private,Pharmacy
+PT00755,65+,F,BC,West,Both,Specialist
+PT00756,50-64,F,ON,Ontario,Both,Specialist
+PT00757,35-49,M,ON,Ontario,Both,Specialist
+PT00758,65+,M,SK,West,Public,Specialist
+PT00759,18-34,F,ON,Ontario,Public,Specialist
+PT00760,65+,F,QC,Quebec,Public,Specialist
+PT00761,50-64,F,BC,West,Public,Clinic Nurse
+PT00762,50-64,M,ON,Ontario,None,Specialist
+PT00763,65+,M,ON,Ontario,Private,Specialist
+PT00764,50-64,M,ON,Ontario,Private,Clinic Nurse
+PT00765,35-49,F,SK,West,Private,Specialist
+PT00766,35-49,M,ON,Ontario,None,Specialist
+PT00767,50-64,M,ON,Ontario,Private,Clinic Nurse
+PT00768,50-64,F,ON,Ontario,Public,Self
+PT00769,35-49,M,ON,Ontario,Both,Clinic Nurse
+PT00770,50-64,F,BC,West,None,Specialist
+PT00771,50-64,F,ON,Ontario,Private,Specialist
+PT00772,35-49,M,QC,Quebec,Both,Self
+PT00773,18-34,F,QC,Quebec,Both,Clinic Nurse
+PT00774,35-49,M,AB,West,Private,Clinic Nurse
+PT00775,18-34,F,ON,Ontario,Public,Clinic Nurse
+PT00776,18-34,F,AB,West,Private,Specialist
+PT00777,35-49,F,BC,West,Public,Specialist
+PT00778,18-34,F,ON,Ontario,Public,Clinic Nurse
+PT00779,35-49,F,AB,West,Private,Pharmacy
+PT00780,50-64,M,AB,West,Private,Specialist
+PT00781,35-49,F,ON,Ontario,Private,Clinic Nurse
+PT00782,65+,F,SK,West,Private,Specialist
+PT00783,65+,M,QC,Quebec,Public,Self
+PT00784,50-64,F,QC,Quebec,Private,Specialist
+PT00785,65+,M,NB,Atlantic,Private,Clinic Nurse
+PT00786,65+,F,ON,Ontario,Public,Specialist
+PT00787,35-49,F,AB,West,Public,Clinic Nurse
+PT00788,50-64,M,ON,Ontario,Public,Clinic Nurse
+PT00789,18-34,M,AB,West,None,Specialist
+PT00790,50-64,M,QC,Quebec,Private,Pharmacy
+PT00791,50-64,F,ON,Ontario,Both,Pharmacy
+PT00792,18-34,F,QC,Quebec,Private,Pharmacy
+PT00793,35-49,M,ON,Ontario,Public,Specialist
+PT00794,65+,M,ON,Ontario,None,Clinic Nurse
+PT00795,35-49,M,ON,Ontario,Both,Clinic Nurse
+PT00796,35-49,F,ON,Ontario,Public,Clinic Nurse
+PT00797,35-49,M,ON,Ontario,Public,Specialist
+PT00798,35-49,F,ON,Ontario,Private,Clinic Nurse
+PT00799,65+,F,BC,West,Public,Specialist
+PT00800,50-64,F,BC,West,Public,Specialist
+PT00801,35-49,F,BC,West,None,Specialist
+PT00802,35-49,M,ON,Ontario,Public,Specialist
+PT00803,18-34,F,MB,West,Private,Specialist
+PT00804,35-49,F,QC,Quebec,Public,Specialist
+PT00805,65+,M,ON,Ontario,Private,Clinic Nurse
+PT00806,50-64,M,ON,Ontario,Private,Specialist
+PT00807,35-49,F,BC,West,Private,Specialist
+PT00808,50-64,M,ON,Ontario,Public,Clinic Nurse
+PT00809,35-49,F,QC,Quebec,Private,Pharmacy
+PT00810,50-64,M,NB,Atlantic,Private,Pharmacy
+PT00811,50-64,F,ON,Ontario,Private,Pharmacy
+PT00812,50-64,F,ON,Ontario,Both,Self
+PT00813,50-64,F,NB,Atlantic,Public,Clinic Nurse
+PT00814,65+,F,QC,Quebec,Private,Self
+PT00815,35-49,F,ON,Ontario,Private,Pharmacy
+PT00816,18-34,F,MB,West,Public,Specialist
+PT00817,35-49,M,MB,West,Private,Pharmacy
+PT00818,50-64,F,QC,Quebec,Public,Clinic Nurse
+PT00819,50-64,F,BC,West,Private,Clinic Nurse
+PT00820,50-64,M,ON,Ontario,None,Pharmacy
+PT00821,50-64,M,ON,Ontario,Private,Specialist
+PT00822,35-49,M,QC,Quebec,Public,Specialist
+PT00823,50-64,F,ON,Ontario,Private,Clinic Nurse
+PT00824,50-64,F,BC,West,None,Clinic Nurse
+PT00825,35-49,M,AB,West,None,Pharmacy
+PT00826,35-49,F,ON,Ontario,Public,Pharmacy
+PT00827,18-34,F,QC,Quebec,Private,Clinic Nurse
+PT00828,35-49,M,ON,Ontario,Private,Self
+PT00829,50-64,M,MB,West,Both,Specialist
+PT00830,65+,M,ON,Ontario,Public,Self
+PT00831,50-64,F,BC,West,Private,Specialist
+PT00832,35-49,M,QC,Quebec,Private,Clinic Nurse
+PT00833,50-64,F,QC,Quebec,Private,Specialist
+PT00834,50-64,M,BC,West,Both,Clinic Nurse
+PT00835,35-49,F,BC,West,Public,Specialist
+PT00836,65+,F,QC,Quebec,Public,Specialist
+PT00837,18-34,F,AB,West,Public,Clinic Nurse
+PT00838,18-34,M,NB,Atlantic,Private,Clinic Nurse
+PT00839,18-34,M,QC,Quebec,Private,Specialist
+PT00840,18-34,M,QC,Quebec,Private,Clinic Nurse
+PT00841,65+,M,ON,Ontario,Both,Specialist
+PT00842,35-49,M,AB,West,Private,Specialist
+PT00843,35-49,M,QC,Quebec,Private,Specialist
+PT00844,35-49,F,QC,Quebec,Private,Clinic Nurse
+PT00845,35-49,M,ON,Ontario,Private,Clinic Nurse
+PT00846,35-49,F,MB,West,Public,Clinic Nurse
+PT00847,18-34,F,QC,Quebec,Private,Pharmacy
+PT00848,50-64,F,BC,West,Private,Clinic Nurse
+PT00849,18-34,F,ON,Ontario,Public,Clinic Nurse
+PT00850,50-64,M,NS,Atlantic,Private,Self
+PT00851,35-49,M,ON,Ontario,Private,Specialist
+PT00852,50-64,F,ON,Ontario,Private,Specialist
+PT00853,65+,M,AB,West,Both,Specialist
+PT00854,18-34,F,SK,West,Private,Clinic Nurse
+PT00855,18-34,F,ON,Ontario,Public,Specialist
+PT00856,65+,F,QC,Quebec,None,Specialist
+PT00857,35-49,F,BC,West,Public,Pharmacy
+PT00858,50-64,F,MB,West,Private,Self
+PT00859,18-34,F,ON,Ontario,Public,Specialist
+PT00860,35-49,F,QC,Quebec,Private,Specialist
+PT00861,50-64,F,BC,West,Private,Specialist
+PT00862,65+,M,BC,West,Public,Specialist
+PT00863,35-49,F,AB,West,Private,Pharmacy
+PT00864,50-64,F,QC,Quebec,Private,Clinic Nurse
+PT00865,50-64,F,ON,Ontario,Private,Specialist
+PT00866,18-34,F,MB,West,Private,Specialist
+PT00867,35-49,F,AB,West,Private,Specialist
+PT00868,35-49,F,AB,West,Public,Specialist
+PT00869,35-49,M,ON,Ontario,None,Specialist
+PT00870,50-64,M,ON,Ontario,Private,Clinic Nurse
+PT00871,35-49,M,BC,West,Public,Specialist
+PT00872,35-49,M,ON,Ontario,Private,Pharmacy
+PT00873,50-64,F,NB,Atlantic,Private,Specialist
+PT00874,50-64,F,ON,Ontario,Private,Clinic Nurse
+PT00875,50-64,F,BC,West,Private,Specialist
+PT00876,50-64,F,MB,West,Private,Specialist
+PT00877,35-49,F,QC,Quebec,Private,Pharmacy
+PT00878,50-64,F,ON,Ontario,Private,Clinic Nurse
+PT00879,35-49,M,QC,Quebec,Public,Specialist
+PT00880,35-49,F,QC,Quebec,Private,Specialist
+PT00881,18-34,F,QC,Quebec,Private,Clinic Nurse
+PT00882,50-64,M,QC,Quebec,Private,Pharmacy
+PT00883,50-64,F,SK,West,Public,Clinic Nurse
+PT00884,35-49,M,QC,Quebec,Private,Specialist
+PT00885,65+,M,ON,Ontario,Public,Specialist
+PT00886,65+,M,ON,Ontario,Private,Specialist
+PT00887,18-34,F,QC,Quebec,Private,Specialist
+PT00888,50-64,F,ON,Ontario,None,Clinic Nurse
+PT00889,35-49,M,ON,Ontario,Private,Clinic Nurse
+PT00890,65+,M,BC,West,Private,Specialist
+PT00891,35-49,M,ON,Ontario,Private,Clinic Nurse
+PT00892,35-49,F,NS,Atlantic,None,Clinic Nurse
+PT00893,35-49,F,ON,Ontario,Public,Clinic Nurse
+PT00894,35-49,F,ON,Ontario,Public,Specialist
+PT00895,50-64,F,AB,West,None,Specialist
+PT00896,50-64,F,MB,West,Private,Specialist
+PT00897,35-49,M,ON,Ontario,None,Specialist
+PT00898,50-64,F,ON,Ontario,Private,Specialist
+PT00899,65+,M,ON,Ontario,Public,Specialist
+PT00900,65+,M,QC,Quebec,Private,Specialist
+PT00901,50-64,F,QC,Quebec,Private,Specialist
+PT00902,35-49,F,ON,Ontario,None,Pharmacy
+PT00903,18-34,M,ON,Ontario,Private,Clinic Nurse
+PT00904,65+,F,QC,Quebec,None,Specialist
+PT00905,50-64,F,NS,Atlantic,Private,Pharmacy
+PT00906,50-64,M,BC,West,Public,Specialist
+PT00907,65+,M,QC,Quebec,None,Specialist
+PT00908,18-34,M,ON,Ontario,Private,Pharmacy
+PT00909,50-64,M,ON,Ontario,None,Specialist
+PT00910,35-49,F,ON,Ontario,Public,Specialist
+PT00911,18-34,M,AB,West,Public,Specialist
+PT00912,35-49,M,MB,West,Private,Specialist
+PT00913,35-49,M,MB,West,Public,Clinic Nurse
+PT00914,65+,M,NB,Atlantic,Public,Specialist
+PT00915,35-49,M,NB,Atlantic,Private,Specialist
+PT00916,65+,M,NS,Atlantic,Private,Specialist
+PT00917,50-64,F,ON,Ontario,Private,Specialist
+PT00918,50-64,M,ON,Ontario,Both,Specialist
+PT00919,65+,F,ON,Ontario,Private,Pharmacy
+PT00920,35-49,M,QC,Quebec,Public,Clinic Nurse
+PT00921,35-49,M,ON,Ontario,None,Specialist
+PT00922,18-34,M,AB,West,Private,Clinic Nurse
+PT00923,35-49,F,BC,West,Private,Specialist
+PT00924,65+,F,QC,Quebec,Public,Specialist
+PT00925,35-49,F,ON,Ontario,Private,Specialist
+PT00926,35-49,F,ON,Ontario,Public,Specialist
+PT00927,35-49,F,ON,Ontario,Public,Clinic Nurse
+PT00928,50-64,M,AB,West,Public,Self
+PT00929,50-64,F,QC,Quebec,Private,Specialist
+PT00930,35-49,M,BC,West,Public,Specialist
+PT00931,50-64,F,ON,Ontario,Public,Clinic Nurse
+PT00932,50-64,M,ON,Ontario,Private,Specialist
+PT00933,50-64,M,QC,Quebec,Public,Specialist
+PT00934,35-49,M,AB,West,Both,Self
+PT00935,50-64,M,AB,West,Public,Pharmacy
+PT00936,18-34,M,ON,Ontario,Private,Self
+PT00937,35-49,M,NS,Atlantic,Private,Specialist
+PT00938,50-64,M,ON,Ontario,Private,Specialist
+PT00939,50-64,F,MB,West,Private,Specialist
+PT00940,35-49,F,ON,Ontario,Private,Pharmacy
+PT00941,65+,M,ON,Ontario,None,Specialist
+PT00942,18-34,F,AB,West,Private,Specialist
+PT00943,50-64,F,ON,Ontario,Both,Specialist
+PT00944,65+,M,QC,Quebec,Private,Clinic Nurse
+PT00945,50-64,F,QC,Quebec,Private,Clinic Nurse
+PT00946,65+,M,ON,Ontario,Private,Clinic Nurse
+PT00947,50-64,M,BC,West,Private,Specialist
+PT00948,50-64,M,AB,West,Both,Clinic Nurse
+PT00949,50-64,M,MB,West,None,Specialist
+PT00950,50-64,M,ON,Ontario,Both,Specialist
+PT00951,35-49,M,QC,Quebec,Private,Specialist
+PT00952,50-64,M,ON,Ontario,Public,Specialist
+PT00953,35-49,F,ON,Ontario,Private,Specialist
+PT00954,65+,M,ON,Ontario,None,Self
+PT00955,35-49,M,NS,Atlantic,Public,Specialist
+PT00956,35-49,F,MB,West,Private,Specialist
+PT00957,65+,F,AB,West,Private,Clinic Nurse
+PT00958,35-49,F,QC,Quebec,Private,Clinic Nurse
+PT00959,35-49,F,QC,Quebec,Private,Specialist
+PT00960,50-64,M,QC,Quebec,None,Clinic Nurse
+PT00961,18-34,F,QC,Quebec,Both,Specialist
+PT00962,18-34,F,QC,Quebec,None,Specialist
+PT00963,50-64,M,ON,Ontario,Private,Clinic Nurse
+PT00964,35-49,F,ON,Ontario,Public,Clinic Nurse
+PT00965,35-49,F,NS,Atlantic,Private,Specialist
+PT00966,18-34,M,QC,Quebec,Public,Specialist
+PT00967,35-49,F,NS,Atlantic,Private,Specialist
+PT00968,35-49,F,ON,Ontario,Private,Specialist
+PT00969,18-34,M,QC,Quebec,Public,Pharmacy
+PT00970,50-64,M,ON,Ontario,Private,Specialist
+PT00971,50-64,M,ON,Ontario,Private,Pharmacy
+PT00972,18-34,F,ON,Ontario,Public,Specialist
+PT00973,35-49,F,ON,Ontario,Private,Pharmacy
+PT00974,65+,M,SK,West,None,Specialist
+PT00975,50-64,M,ON,Ontario,Public,Specialist
+PT00976,35-49,F,QC,Quebec,Both,Specialist
+PT00977,35-49,M,QC,Quebec,Public,Specialist
+PT00978,35-49,F,QC,Quebec,Public,Pharmacy
+PT00979,65+,M,QC,Quebec,Public,Clinic Nurse
+PT00980,65+,M,ON,Ontario,Both,Clinic Nurse
+PT00981,65+,M,NB,Atlantic,Public,Specialist
+PT00982,35-49,M,AB,West,Private,Clinic Nurse
+PT00983,35-49,F,BC,West,Private,Clinic Nurse
+PT00984,18-34,M,QC,Quebec,Public,Pharmacy
+PT00985,35-49,F,ON,Ontario,Private,Clinic Nurse
+PT00986,35-49,M,SK,West,Private,Clinic Nurse
+PT00987,50-64,M,ON,Ontario,Private,Specialist
+PT00988,35-49,F,ON,Ontario,Public,Self
+PT00989,65+,F,ON,Ontario,Private,Specialist
+PT00990,18-34,F,AB,West,Public,Specialist
+PT00991,18-34,F,BC,West,Both,Pharmacy
+PT00992,65+,F,AB,West,Both,Specialist
+PT00993,50-64,M,AB,West,Private,Specialist
+PT00994,35-49,F,ON,Ontario,Public,Specialist
+PT00995,50-64,M,SK,West,Public,Specialist
+PT00996,35-49,M,QC,Quebec,Private,Pharmacy
+PT00997,18-34,M,BC,West,Public,Pharmacy
+PT00998,35-49,F,ON,Ontario,Private,Specialist
+PT00999,35-49,M,NB,Atlantic,None,Self
+PT01000,50-64,M,ON,Ontario,Private,Clinic Nurse
+PT01001,35-49,M,ON,Ontario,Both,Pharmacy
+PT01002,50-64,M,QC,Quebec,Public,Specialist
+PT01003,50-64,M,ON,Ontario,Private,Specialist
+PT01004,18-34,F,ON,Ontario,Public,Specialist
+PT01005,18-34,M,BC,West,Private,Specialist
+PT01006,35-49,F,QC,Quebec,Public,Clinic Nurse
+PT01007,50-64,M,SK,West,Public,Specialist
+PT01008,50-64,F,ON,Ontario,Private,Specialist
+PT01009,50-64,F,BC,West,Private,Clinic Nurse
+PT01010,35-49,F,QC,Quebec,Public,Specialist
+PT01011,35-49,F,BC,West,Private,Specialist
+PT01012,50-64,M,QC,Quebec,Both,Clinic Nurse
+PT01013,35-49,F,QC,Quebec,Public,Pharmacy
+PT01014,50-64,M,NS,Atlantic,Public,Specialist
+PT01015,35-49,F,ON,Ontario,Private,Self
+PT01016,35-49,M,ON,Ontario,Public,Pharmacy
+PT01017,50-64,F,BC,West,None,Clinic Nurse
+PT01018,50-64,F,AB,West,Private,Specialist
+PT01019,50-64,F,ON,Ontario,Private,Clinic Nurse
+PT01020,35-49,F,QC,Quebec,Private,Pharmacy
+PT01021,65+,M,MB,West,Private,Specialist
+PT01022,65+,M,BC,West,Public,Self
+PT01023,65+,F,NB,Atlantic,Private,Pharmacy
+PT01024,50-64,F,QC,Quebec,Public,Specialist
+PT01025,50-64,F,BC,West,Private,Clinic Nurse
+PT01026,50-64,F,ON,Ontario,Private,Specialist
+PT01027,35-49,M,NS,Atlantic,Private,Clinic Nurse
+PT01028,35-49,F,ON,Ontario,Both,Pharmacy
+PT01029,50-64,M,BC,West,Public,Specialist
+PT01030,18-34,M,QC,Quebec,Private,Specialist
+PT01031,18-34,F,QC,Quebec,Both,Specialist
+PT01032,65+,F,BC,West,Private,Pharmacy
+PT01033,18-34,F,QC,Quebec,Private,Specialist
+PT01034,50-64,F,MB,West,Private,Pharmacy
+PT01035,50-64,F,QC,Quebec,None,Specialist
+PT01036,35-49,M,BC,West,Public,Specialist
+PT01037,65+,F,ON,Ontario,Public,Pharmacy
+PT01038,35-49,M,QC,Quebec,Private,Clinic Nurse
+PT01039,65+,M,QC,Quebec,Private,Specialist
+PT01040,50-64,M,ON,Ontario,Public,Specialist
+PT01041,35-49,M,ON,Ontario,Private,Specialist
+PT01042,18-34,F,BC,West,None,Specialist
+PT01043,35-49,F,BC,West,Public,Specialist
+PT01044,35-49,F,BC,West,Private,Clinic Nurse
+PT01045,35-49,M,ON,Ontario,Public,Specialist
+PT01046,65+,M,ON,Ontario,None,Specialist
+PT01047,35-49,F,ON,Ontario,Private,Specialist
+PT01048,65+,F,AB,West,Public,Specialist
+PT01049,18-34,F,AB,West,None,Self
+PT01050,65+,F,ON,Ontario,Private,Specialist
+PT01051,35-49,M,BC,West,Both,Specialist
+PT01052,35-49,F,ON,Ontario,Private,Clinic Nurse
+PT01053,50-64,F,ON,Ontario,Public,Pharmacy
+PT01054,18-34,F,ON,Ontario,Both,Clinic Nurse
+PT01055,65+,F,ON,Ontario,Public,Pharmacy
+PT01056,35-49,F,BC,West,Public,Pharmacy
+PT01057,50-64,M,SK,West,Public,Clinic Nurse
+PT01058,50-64,F,ON,Ontario,Private,Self
+PT01059,50-64,M,QC,Quebec,Private,Specialist
+PT01060,18-34,F,BC,West,Private,Pharmacy
+PT01061,18-34,F,NS,Atlantic,Public,Pharmacy
+PT01062,18-34,F,BC,West,Private,Pharmacy
+PT01063,35-49,F,ON,Ontario,Private,Specialist
+PT01064,18-34,F,BC,West,Both,Clinic Nurse
+PT01065,65+,F,ON,Ontario,Private,Specialist
+PT01066,50-64,M,NB,Atlantic,Private,Clinic Nurse
+PT01067,50-64,M,QC,Quebec,Private,Specialist
+PT01068,35-49,M,BC,West,Private,Clinic Nurse
+PT01069,35-49,F,ON,Ontario,Public,Clinic Nurse
+PT01070,50-64,M,QC,Quebec,Private,Specialist
+PT01071,35-49,M,MB,West,Private,Specialist
+PT01072,35-49,F,BC,West,None,Specialist
+PT01073,35-49,F,QC,Quebec,Both,Clinic Nurse
+PT01074,50-64,F,SK,West,Public,Clinic Nurse
+PT01075,65+,M,AB,West,Both,Clinic Nurse
+PT01076,35-49,F,ON,Ontario,None,Specialist
+PT01077,50-64,F,QC,Quebec,Private,Pharmacy
+PT01078,18-34,M,QC,Quebec,Public,Clinic Nurse
+PT01079,35-49,F,BC,West,Public,Specialist
+PT01080,50-64,M,ON,Ontario,Private,Specialist
+PT01081,18-34,M,ON,Ontario,Private,Specialist
+PT01082,50-64,M,SK,West,Private,Specialist
+PT01083,35-49,M,SK,West,Public,Specialist
+PT01084,18-34,F,AB,West,Both,Specialist
+PT01085,65+,M,NB,Atlantic,Public,Specialist
+PT01086,35-49,M,BC,West,Private,Specialist
+PT01087,50-64,M,AB,West,Private,Specialist
+PT01088,35-49,F,AB,West,Private,Pharmacy
+PT01089,65+,F,QC,Quebec,Public,Specialist
+PT01090,35-49,F,QC,Quebec,None,Specialist
+PT01091,35-49,F,ON,Ontario,Both,Clinic Nurse
+PT01092,50-64,M,BC,West,None,Specialist
+PT01093,35-49,M,ON,Ontario,Both,Specialist
+PT01094,35-49,M,ON,Ontario,None,Specialist
+PT01095,65+,M,QC,Quebec,Private,Specialist
+PT01096,50-64,F,QC,Quebec,Private,Clinic Nurse
+PT01097,50-64,F,ON,Ontario,Private,Specialist
+PT01098,50-64,F,AB,West,Private,Specialist
+PT01099,65+,F,AB,West,Private,Clinic Nurse
+PT01100,65+,F,ON,Ontario,Private,Self
+PT01101,50-64,F,ON,Ontario,None,Specialist
+PT01102,35-49,F,ON,Ontario,Private,Specialist
+PT01103,18-34,M,AB,West,None,Specialist
+PT01104,50-64,F,AB,West,Public,Clinic Nurse
+PT01105,65+,F,ON,Ontario,Public,Clinic Nurse
+PT01106,35-49,F,AB,West,Public,Clinic Nurse
+PT01107,18-34,M,ON,Ontario,Private,Specialist
+PT01108,35-49,M,QC,Quebec,Public,Specialist
+PT01109,50-64,F,NB,Atlantic,Private,Pharmacy
+PT01110,65+,F,ON,Ontario,None,Specialist
+PT01111,18-34,M,ON,Ontario,Private,Self
+PT01112,50-64,M,QC,Quebec,Private,Specialist
+PT01113,50-64,M,BC,West,Public,Specialist
+PT01114,65+,F,SK,West,Public,Specialist
+PT01115,18-34,M,NB,Atlantic,Private,Specialist
+PT01116,65+,M,ON,Ontario,Public,Pharmacy
+PT01117,50-64,F,ON,Ontario,Private,Specialist
+PT01118,50-64,M,AB,West,Public,Clinic Nurse
+PT01119,18-34,F,ON,Ontario,Private,Clinic Nurse
+PT01120,50-64,M,MB,West,Private,Pharmacy
+PT01121,50-64,F,BC,West,Private,Clinic Nurse
+PT01122,35-49,F,ON,Ontario,Private,Self
+PT01123,35-49,M,AB,West,Private,Pharmacy
+PT01124,50-64,M,ON,Ontario,Private,Specialist
+PT01125,50-64,F,QC,Quebec,Private,Pharmacy
+PT01126,18-34,M,QC,Quebec,Private,Self
+PT01127,35-49,F,QC,Quebec,Public,Specialist
+PT01128,35-49,F,BC,West,Private,Clinic Nurse
+PT01129,65+,M,BC,West,Public,Specialist
+PT01130,65+,F,NB,Atlantic,None,Clinic Nurse
+PT01131,35-49,F,NB,Atlantic,Private,Specialist
+PT01132,18-34,M,QC,Quebec,None,Clinic Nurse
+PT01133,35-49,F,ON,Ontario,Private,Specialist
+PT01134,35-49,F,BC,West,Private,Clinic Nurse
+PT01135,65+,F,NB,Atlantic,Public,Specialist
+PT01136,50-64,M,ON,Ontario,Public,Clinic Nurse
+PT01137,18-34,F,QC,Quebec,Both,Specialist
+PT01138,18-34,F,QC,Quebec,Private,Clinic Nurse
+PT01139,35-49,M,ON,Ontario,Public,Specialist
+PT01140,65+,F,BC,West,Private,Specialist
+PT01141,50-64,F,ON,Ontario,Private,Specialist
+PT01142,50-64,M,AB,West,Private,Pharmacy
+PT01143,35-49,M,AB,West,None,Specialist
+PT01144,65+,F,AB,West,Private,Clinic Nurse
+PT01145,35-49,M,QC,Quebec,Both,Specialist
+PT01146,65+,M,ON,Ontario,Public,Clinic Nurse
+PT01147,65+,F,BC,West,Public,Specialist
+PT01148,50-64,M,AB,West,Public,Specialist
+PT01149,65+,M,QC,Quebec,Both,Specialist
+PT01150,35-49,M,MB,West,Private,Specialist
+PT01151,50-64,F,ON,Ontario,Private,Specialist
+PT01152,18-34,M,MB,West,Public,Specialist
+PT01153,35-49,M,ON,Ontario,Private,Specialist
+PT01154,35-49,M,ON,Ontario,Private,Self
+PT01155,18-34,M,QC,Quebec,Private,Specialist
+PT01156,18-34,M,ON,Ontario,Private,Pharmacy
+PT01157,35-49,M,ON,Ontario,Private,Specialist
+PT01158,50-64,M,ON,Ontario,Private,Specialist
+PT01159,35-49,F,QC,Quebec,None,Specialist
+PT01160,35-49,F,AB,West,Private,Specialist
+PT01161,65+,M,ON,Ontario,None,Specialist
+PT01162,65+,F,BC,West,None,Pharmacy
+PT01163,18-34,M,AB,West,Private,Clinic Nurse
+PT01164,35-49,M,ON,Ontario,Public,Clinic Nurse
+PT01165,50-64,M,ON,Ontario,Public,Specialist
+PT01166,50-64,F,AB,West,Public,Specialist
+PT01167,35-49,M,AB,West,Private,Clinic Nurse
+PT01168,50-64,F,QC,Quebec,Private,Specialist
+PT01169,18-34,F,AB,West,Private,Specialist
+PT01170,35-49,F,ON,Ontario,Public,Specialist
+PT01171,50-64,F,QC,Quebec,None,Specialist
+PT01172,50-64,F,BC,West,Public,Clinic Nurse
+PT01173,65+,M,ON,Ontario,Public,Specialist
+PT01174,18-34,M,AB,West,None,Specialist
+PT01175,18-34,F,QC,Quebec,Public,Pharmacy
+PT01176,18-34,F,AB,West,Private,Self
+PT01177,35-49,F,QC,Quebec,Both,Specialist
+PT01178,18-34,M,ON,Ontario,Private,Specialist
+PT01179,50-64,M,ON,Ontario,Private,Clinic Nurse
+PT01180,50-64,F,ON,Ontario,Public,Specialist
+PT01181,50-64,F,AB,West,None,Specialist
+PT01182,35-49,F,ON,Ontario,Private,Specialist
+PT01183,18-34,M,ON,Ontario,Public,Specialist
+PT01184,50-64,F,ON,Ontario,Private,Self
+PT01185,18-34,F,ON,Ontario,Private,Clinic Nurse
+PT01186,65+,F,AB,West,Private,Self
+PT01187,18-34,F,QC,Quebec,Public,Clinic Nurse
+PT01188,50-64,F,NB,Atlantic,Both,Clinic Nurse
+PT01189,65+,F,ON,Ontario,Private,Clinic Nurse
+PT01190,50-64,M,BC,West,Private,Clinic Nurse
+PT01191,50-64,F,QC,Quebec,Private,Specialist
+PT01192,50-64,F,QC,Quebec,Private,Specialist
+PT01193,18-34,F,MB,West,Public,Specialist
+PT01194,50-64,F,NB,Atlantic,Public,Specialist
+PT01195,65+,M,MB,West,Public,Specialist
+PT01196,65+,M,ON,Ontario,Private,Specialist
+PT01197,35-49,F,ON,Ontario,Public,Clinic Nurse
+PT01198,35-49,M,BC,West,Private,Specialist
+PT01199,50-64,M,ON,Ontario,Private,Specialist
+PT01200,50-64,M,BC,West,None,Specialist
+PT01201,35-49,F,QC,Quebec,Public,Specialist
+PT01202,18-34,F,QC,Quebec,None,Self
+PT01203,18-34,F,AB,West,None,Specialist
+PT01204,35-49,M,BC,West,Public,Specialist
+PT01205,18-34,M,ON,Ontario,None,Specialist
+PT01206,18-34,F,ON,Ontario,Private,Pharmacy
+PT01207,18-34,F,QC,Quebec,Private,Clinic Nurse
+PT01208,65+,F,QC,Quebec,Private,Specialist
+PT01209,18-34,F,ON,Ontario,Private,Specialist
+PT01210,18-34,M,QC,Quebec,Private,Clinic Nurse
+PT01211,35-49,F,AB,West,Private,Pharmacy
+PT01212,35-49,M,AB,West,Public,Specialist
+PT01213,65+,M,QC,Quebec,Both,Specialist
+PT01214,65+,M,ON,Ontario,Public,Specialist
+PT01215,35-49,M,ON,Ontario,Private,Specialist
+PT01216,35-49,F,QC,Quebec,Public,Clinic Nurse
+PT01217,35-49,M,ON,Ontario,Private,Self
+PT01218,18-34,M,QC,Quebec,Private,Self
+PT01219,35-49,F,BC,West,Private,Clinic Nurse
+PT01220,18-34,F,ON,Ontario,Private,Specialist
+PT01221,18-34,F,ON,Ontario,Private,Self
+PT01222,50-64,F,ON,Ontario,Both,Specialist
+PT01223,18-34,F,MB,West,Public,Specialist
+PT01224,18-34,F,BC,West,Public,Clinic Nurse
+PT01225,50-64,M,ON,Ontario,Private,Specialist
+PT01226,35-49,F,MB,West,Both,Pharmacy
+PT01227,18-34,F,QC,Quebec,Public,Self
+PT01228,18-34,F,QC,Quebec,Private,Clinic Nurse
+PT01229,35-49,F,SK,West,Public,Clinic Nurse
+PT01230,35-49,M,ON,Ontario,Public,Specialist
+PT01231,65+,F,ON,Ontario,Private,Specialist
+PT01232,65+,F,QC,Quebec,Private,Clinic Nurse
+PT01233,35-49,F,ON,Ontario,Public,Clinic Nurse
+PT01234,35-49,F,BC,West,Private,Pharmacy
+PT01235,50-64,M,ON,Ontario,Private,Specialist
+PT01236,50-64,M,ON,Ontario,Private,Specialist
+PT01237,35-49,F,ON,Ontario,None,Specialist
+PT01238,18-34,M,QC,Quebec,Private,Clinic Nurse
+PT01239,35-49,F,ON,Ontario,Private,Clinic Nurse
+PT01240,50-64,M,ON,Ontario,Private,Self
+PT01241,18-34,M,AB,West,Both,Specialist
+PT01242,35-49,F,ON,Ontario,Public,Specialist
+PT01243,35-49,M,ON,Ontario,None,Specialist
+PT01244,35-49,M,ON,Ontario,Private,Specialist
+PT01245,35-49,F,ON,Ontario,Private,Specialist
+PT01246,50-64,M,ON,Ontario,Public,Clinic Nurse
+PT01247,50-64,M,BC,West,Private,Specialist
+PT01248,35-49,F,ON,Ontario,Both,Specialist
+PT01249,18-34,M,MB,West,Both,Clinic Nurse
+PT01250,65+,M,SK,West,Private,Pharmacy
+PT01251,35-49,F,ON,Ontario,None,Specialist
+PT01252,18-34,F,ON,Ontario,Public,Specialist
+PT01253,35-49,M,ON,Ontario,Private,Clinic Nurse
+PT01254,65+,M,BC,West,Public,Clinic Nurse
+PT01255,50-64,F,ON,Ontario,Private,Pharmacy
+PT01256,65+,F,AB,West,Both,Specialist
+PT01257,50-64,F,AB,West,Private,Specialist
+PT01258,35-49,M,AB,West,Private,Pharmacy
+PT01259,35-49,M,QC,Quebec,Public,Specialist
+PT01260,35-49,F,NB,Atlantic,Private,Specialist
+PT01261,50-64,M,ON,Ontario,Private,Self
+PT01262,50-64,M,QC,Quebec,Public,Specialist
+PT01263,18-34,F,ON,Ontario,Private,Clinic Nurse
+PT01264,65+,F,NS,Atlantic,Private,Pharmacy
+PT01265,35-49,M,QC,Quebec,Private,Specialist
+PT01266,18-34,F,AB,West,Private,Clinic Nurse
+PT01267,35-49,F,ON,Ontario,Private,Specialist
+PT01268,65+,M,NB,Atlantic,Public,Pharmacy
+PT01269,65+,M,QC,Quebec,None,Pharmacy
+PT01270,50-64,F,QC,Quebec,Private,Pharmacy
+PT01271,65+,M,NB,Atlantic,None,Specialist
+PT01272,65+,M,ON,Ontario,Public,Clinic Nurse
+PT01273,65+,F,QC,Quebec,Public,Pharmacy
+PT01274,65+,F,QC,Quebec,Public,Clinic Nurse
+PT01275,35-49,M,ON,Ontario,Public,Clinic Nurse
+PT01276,50-64,M,ON,Ontario,Both,Specialist
+PT01277,50-64,F,ON,Ontario,Public,Pharmacy
+PT01278,50-64,M,ON,Ontario,Public,Specialist
+PT01279,18-34,M,AB,West,Private,Specialist
+PT01280,50-64,M,QC,Quebec,Private,Pharmacy
+PT01281,65+,M,ON,Ontario,Public,Pharmacy
+PT01282,35-49,F,QC,Quebec,Private,Self
+PT01283,65+,F,QC,Quebec,Private,Specialist
+PT01284,35-49,F,BC,West,Private,Specialist
+PT01285,35-49,M,SK,West,Private,Specialist
+PT01286,18-34,M,SK,West,Public,Specialist
+PT01287,50-64,M,QC,Quebec,Public,Pharmacy
+PT01288,50-64,F,ON,Ontario,Private,Clinic Nurse
+PT01289,35-49,M,QC,Quebec,Private,Specialist
+PT01290,50-64,F,QC,Quebec,Private,Specialist
+PT01291,35-49,F,QC,Quebec,Private,Specialist
+PT01292,35-49,F,BC,West,Public,Pharmacy
+PT01293,65+,M,QC,Quebec,Public,Clinic Nurse
+PT01294,50-64,F,ON,Ontario,Public,Specialist
+PT01295,50-64,M,ON,Ontario,Public,Specialist
+PT01296,50-64,M,ON,Ontario,None,Specialist
+PT01297,65+,M,ON,Ontario,Public,Specialist
+PT01298,35-49,F,ON,Ontario,Public,Pharmacy
+PT01299,35-49,M,BC,West,Private,Clinic Nurse
+PT01300,18-34,M,ON,Ontario,Private,Specialist
+PT01301,50-64,F,ON,Ontario,None,Clinic Nurse
+PT01302,50-64,M,QC,Quebec,Private,Specialist
+PT01303,50-64,M,AB,West,Private,Specialist
+PT01304,35-49,F,ON,Ontario,None,Clinic Nurse
+PT01305,18-34,F,AB,West,Public,Specialist
+PT01306,50-64,F,SK,West,Private,Specialist
+PT01307,65+,F,QC,Quebec,Private,Pharmacy
+PT01308,35-49,M,BC,West,Private,Pharmacy
+PT01309,35-49,F,ON,Ontario,Public,Specialist
+PT01310,35-49,F,NS,Atlantic,Private,Clinic Nurse
+PT01311,35-49,F,QC,Quebec,None,Specialist
+PT01312,35-49,F,SK,West,None,Clinic Nurse
+PT01313,35-49,F,QC,Quebec,Public,Specialist
+PT01314,50-64,M,ON,Ontario,Public,Clinic Nurse
+PT01315,35-49,F,ON,Ontario,Private,Specialist
+PT01316,35-49,F,BC,West,Private,Pharmacy
+PT01317,18-34,M,QC,Quebec,Public,Pharmacy
+PT01318,65+,M,ON,Ontario,Private,Specialist
+PT01319,35-49,F,BC,West,Private,Clinic Nurse
+PT01320,35-49,F,AB,West,Private,Specialist
+PT01321,18-34,F,QC,Quebec,Private,Clinic Nurse
+PT01322,50-64,F,QC,Quebec,Private,Specialist
+PT01323,65+,F,ON,Ontario,Public,Specialist
+PT01324,18-34,M,AB,West,Both,Clinic Nurse
+PT01325,18-34,M,ON,Ontario,Public,Specialist
+PT01326,18-34,F,MB,West,Both,Specialist
+PT01327,50-64,M,ON,Ontario,Private,Specialist
+PT01328,65+,F,QC,Quebec,Both,Specialist
+PT01329,35-49,F,ON,Ontario,Public,Specialist
+PT01330,35-49,F,ON,Ontario,Private,Clinic Nurse
+PT01331,50-64,F,AB,West,None,Clinic Nurse
+PT01332,50-64,M,QC,Quebec,Private,Specialist
+PT01333,35-49,F,QC,Quebec,Private,Specialist
+PT01334,18-34,M,NS,Atlantic,Private,Clinic Nurse
+PT01335,35-49,F,NS,Atlantic,Private,Clinic Nurse
+PT01336,50-64,M,AB,West,Private,Pharmacy
+PT01337,50-64,M,ON,Ontario,Public,Specialist
+PT01338,50-64,F,QC,Quebec,Both,Specialist
+PT01339,65+,F,MB,West,Private,Clinic Nurse
+PT01340,35-49,M,ON,Ontario,Public,Specialist
+PT01341,35-49,F,ON,Ontario,Private,Specialist
+PT01342,18-34,F,AB,West,Both,Specialist
+PT01343,65+,M,QC,Quebec,Private,Pharmacy
+PT01344,50-64,F,QC,Quebec,Private,Specialist
+PT01345,35-49,F,NB,Atlantic,Public,Clinic Nurse
+PT01346,18-34,F,QC,Quebec,Public,Clinic Nurse
+PT01347,50-64,F,QC,Quebec,Both,Specialist
+PT01348,50-64,F,ON,Ontario,Public,Pharmacy
+PT01349,50-64,F,QC,Quebec,Public,Clinic Nurse
+PT01350,35-49,F,ON,Ontario,Private,Specialist
+PT01351,65+,F,AB,West,Private,Clinic Nurse
+PT01352,50-64,F,AB,West,Private,Specialist
+PT01353,50-64,M,ON,Ontario,Private,Specialist
+PT01354,50-64,M,ON,Ontario,Private,Clinic Nurse
+PT01355,65+,F,MB,West,Public,Clinic Nurse
+PT01356,65+,F,ON,Ontario,Private,Specialist
+PT01357,50-64,M,QC,Quebec,Public,Self
+PT01358,35-49,F,QC,Quebec,Public,Clinic Nurse
+PT01359,35-49,F,BC,West,Public,Clinic Nurse
+PT01360,65+,M,ON,Ontario,Public,Specialist
+PT01361,50-64,F,BC,West,Private,Specialist
+PT01362,18-34,M,ON,Ontario,Private,Specialist
+PT01363,18-34,M,BC,West,Public,Clinic Nurse
+PT01364,65+,M,ON,Ontario,Public,Specialist
+PT01365,65+,F,QC,Quebec,Private,Clinic Nurse
+PT01366,65+,F,QC,Quebec,Private,Specialist
+PT01367,35-49,F,ON,Ontario,Public,Clinic Nurse
+PT01368,50-64,M,ON,Ontario,Public,Pharmacy
+PT01369,65+,M,ON,Ontario,Private,Clinic Nurse
+PT01370,35-49,M,ON,Ontario,Private,Clinic Nurse
+PT01371,18-34,F,ON,Ontario,Both,Pharmacy
+PT01372,65+,M,NS,Atlantic,Private,Specialist
+PT01373,18-34,F,QC,Quebec,Both,Clinic Nurse
+PT01374,50-64,M,AB,West,Private,Self
+PT01375,50-64,F,NB,Atlantic,Public,Clinic Nurse
+PT01376,50-64,F,ON,Ontario,Private,Specialist
+PT01377,35-49,F,BC,West,Private,Self
+PT01378,50-64,M,MB,West,None,Specialist
+PT01379,35-49,F,BC,West,Private,Specialist
+PT01380,65+,F,QC,Quebec,None,Specialist
+PT01381,35-49,F,QC,Quebec,Private,Specialist
+PT01382,50-64,F,ON,Ontario,Both,Specialist
+PT01383,50-64,M,QC,Quebec,None,Specialist
+PT01384,35-49,F,NB,Atlantic,Public,Pharmacy
+PT01385,35-49,F,NS,Atlantic,Private,Specialist
+PT01386,50-64,M,ON,Ontario,Public,Specialist
+PT01387,18-34,F,BC,West,Public,Pharmacy
+PT01388,35-49,F,ON,Ontario,None,Pharmacy
+PT01389,35-49,F,MB,West,Private,Specialist
+PT01390,65+,F,ON,Ontario,Private,Specialist
+PT01391,50-64,F,SK,West,Private,Clinic Nurse
+PT01392,35-49,F,AB,West,Public,Pharmacy
+PT01393,65+,F,ON,Ontario,None,Clinic Nurse
+PT01394,35-49,M,ON,Ontario,Private,Specialist
+PT01395,35-49,M,AB,West,Public,Clinic Nurse
+PT01396,35-49,M,ON,Ontario,None,Clinic Nurse
+PT01397,35-49,F,QC,Quebec,Private,Clinic Nurse
+PT01398,35-49,F,SK,West,Private,Pharmacy
+PT01399,50-64,M,QC,Quebec,Public,Clinic Nurse
+PT01400,18-34,M,QC,Quebec,Public,Clinic Nurse
+PT01401,50-64,F,QC,Quebec,Private,Clinic Nurse
+PT01402,35-49,F,ON,Ontario,Both,Clinic Nurse
+PT01403,35-49,F,NS,Atlantic,Public,Specialist
+PT01404,18-34,F,ON,Ontario,None,Specialist
+PT01405,50-64,F,ON,Ontario,Both,Clinic Nurse
+PT01406,50-64,F,ON,Ontario,Both,Clinic Nurse
+PT01407,35-49,M,NS,Atlantic,Public,Specialist
+PT01408,18-34,M,ON,Ontario,Private,Specialist
+PT01409,35-49,M,AB,West,Public,Clinic Nurse
+PT01410,65+,F,BC,West,Private,Clinic Nurse
+PT01411,35-49,M,AB,West,Public,Specialist
+PT01412,50-64,M,NB,Atlantic,Private,Specialist
+PT01413,35-49,F,AB,West,Public,Specialist
+PT01414,35-49,M,NS,Atlantic,Private,Self
+PT01415,50-64,M,ON,Ontario,Private,Pharmacy
+PT01416,35-49,M,AB,West,Private,Clinic Nurse
+PT01417,18-34,F,QC,Quebec,Public,Specialist
+PT01418,65+,M,QC,Quebec,Both,Clinic Nurse
+PT01419,18-34,F,MB,West,Private,Specialist
+PT01420,35-49,F,NB,Atlantic,Both,Self
+PT01421,35-49,F,BC,West,Both,Specialist
+PT01422,50-64,F,QC,Quebec,Private,Specialist
+PT01423,50-64,F,QC,Quebec,Public,Clinic Nurse
+PT01424,18-34,F,ON,Ontario,Private,Specialist
+PT01425,65+,M,ON,Ontario,Private,Clinic Nurse
+PT01426,50-64,F,QC,Quebec,Public,Clinic Nurse
+PT01427,65+,M,ON,Ontario,Private,Specialist
+PT01428,65+,F,ON,Ontario,Both,Specialist
+PT01429,65+,M,AB,West,None,Clinic Nurse
+PT01430,50-64,M,QC,Quebec,Both,Pharmacy
+PT01431,35-49,M,SK,West,Public,Specialist
+PT01432,35-49,M,BC,West,Public,Specialist
+PT01433,50-64,M,ON,Ontario,None,Clinic Nurse
+PT01434,35-49,F,ON,Ontario,Private,Specialist
+PT01435,50-64,F,ON,Ontario,Private,Clinic Nurse
+PT01436,18-34,F,NB,Atlantic,Public,Clinic Nurse
+PT01437,65+,F,ON,Ontario,Private,Specialist
+PT01438,35-49,F,QC,Quebec,Private,Clinic Nurse
+PT01439,65+,F,SK,West,Private,Specialist
+PT01440,18-34,M,NB,Atlantic,Public,Specialist
+PT01441,18-34,M,ON,Ontario,Private,Clinic Nurse
+PT01442,65+,M,ON,Ontario,Private,Pharmacy
+PT01443,65+,M,ON,Ontario,Private,Clinic Nurse
+PT01444,50-64,F,ON,Ontario,Private,Specialist
+PT01445,65+,F,ON,Ontario,Both,Clinic Nurse
+PT01446,35-49,M,QC,Quebec,Private,Specialist
+PT01447,65+,M,SK,West,Public,Specialist
+PT01448,35-49,F,QC,Quebec,Public,Specialist
+PT01449,50-64,F,BC,West,Private,Specialist
+PT01450,35-49,F,ON,Ontario,Both,Specialist
+PT01451,18-34,F,AB,West,Public,Pharmacy
+PT01452,50-64,F,BC,West,Public,Specialist
+PT01453,50-64,F,AB,West,Private,Pharmacy
+PT01454,18-34,M,NS,Atlantic,Private,Clinic Nurse
+PT01455,65+,M,ON,Ontario,None,Specialist
+PT01456,50-64,F,ON,Ontario,Both,Specialist
+PT01457,18-34,M,ON,Ontario,None,Specialist
+PT01458,50-64,M,QC,Quebec,None,Specialist
+PT01459,35-49,F,NS,Atlantic,Private,Clinic Nurse
+PT01460,18-34,M,ON,Ontario,Both,Self
+PT01461,50-64,F,AB,West,Private,Pharmacy
+PT01462,18-34,M,QC,Quebec,Both,Specialist
+PT01463,18-34,F,ON,Ontario,Private,Specialist
+PT01464,50-64,M,ON,Ontario,Private,Specialist
+PT01465,18-34,M,BC,West,Public,Self
+PT01466,65+,F,BC,West,Both,Specialist
+PT01467,65+,F,QC,Quebec,Public,Specialist
+PT01468,18-34,F,ON,Ontario,Private,Clinic Nurse
+PT01469,50-64,M,BC,West,Private,Clinic Nurse
+PT01470,18-34,M,ON,Ontario,None,Specialist
+PT01471,50-64,F,SK,West,Private,Clinic Nurse
+PT01472,18-34,M,ON,Ontario,Private,Specialist
+PT01473,65+,F,ON,Ontario,Public,Specialist
+PT01474,35-49,F,QC,Quebec,Private,Specialist
+PT01475,50-64,F,QC,Quebec,Public,Specialist
+PT01476,18-34,F,QC,Quebec,Private,Self
+PT01477,35-49,F,QC,Quebec,Both,Specialist
+PT01478,35-49,F,NB,Atlantic,None,Clinic Nurse
+PT01479,50-64,F,QC,Quebec,None,Specialist
+PT01480,65+,M,QC,Quebec,Public,Clinic Nurse
+PT01481,18-34,F,QC,Quebec,Private,Self
+PT01482,18-34,M,ON,Ontario,Public,Specialist
+PT01483,35-49,F,QC,Quebec,Both,Self
+PT01484,35-49,M,ON,Ontario,Public,Clinic Nurse
+PT01485,65+,F,BC,West,Public,Clinic Nurse
+PT01486,65+,M,ON,Ontario,Public,Specialist
+PT01487,65+,F,NB,Atlantic,Public,Clinic Nurse
+PT01488,18-34,F,QC,Quebec,Public,Specialist
+PT01489,35-49,F,MB,West,Private,Self
+PT01490,50-64,F,QC,Quebec,Public,Pharmacy
+PT01491,35-49,M,ON,Ontario,Public,Specialist
+PT01492,50-64,M,AB,West,Private,Pharmacy
+PT01493,35-49,M,BC,West,Both,Pharmacy
+PT01494,35-49,F,AB,West,Public,Clinic Nurse
+PT01495,65+,M,QC,Quebec,Private,Specialist
+PT01496,35-49,M,BC,West,Both,Specialist
+PT01497,65+,F,AB,West,Public,Specialist
+PT01498,35-49,F,BC,West,Public,Specialist
+PT01499,18-34,M,ON,Ontario,Private,Self
+PT01500,35-49,F,BC,West,Both,Specialist
+PT01501,18-34,F,BC,West,Private,Clinic Nurse
+PT01502,50-64,M,NS,Atlantic,Public,Clinic Nurse
+PT01503,18-34,F,ON,Ontario,Private,Clinic Nurse
+PT01504,50-64,F,QC,Quebec,Public,Specialist
+PT01505,65+,F,AB,West,Public,Clinic Nurse
+PT01506,35-49,M,QC,Quebec,Public,Clinic Nurse
+PT01507,18-34,M,BC,West,Public,Clinic Nurse
+PT01508,35-49,M,QC,Quebec,Both,Specialist
+PT01509,50-64,M,ON,Ontario,Public,Clinic Nurse
+PT01510,50-64,M,BC,West,Private,Specialist
+PT01511,18-34,M,ON,Ontario,None,Clinic Nurse
+PT01512,50-64,F,ON,Ontario,Public,Specialist
+PT01513,35-49,F,BC,West,None,Specialist
+PT01514,35-49,M,BC,West,None,Pharmacy
+PT01515,18-34,M,MB,West,None,Specialist
+PT01516,65+,F,ON,Ontario,Public,Pharmacy
+PT01517,18-34,M,ON,Ontario,Public,Pharmacy
+PT01518,35-49,M,NS,Atlantic,Private,Specialist
+PT01519,18-34,F,ON,Ontario,Public,Specialist
+PT01520,50-64,F,ON,Ontario,Public,Specialist
+PT01521,35-49,F,ON,Ontario,Public,Pharmacy
+PT01522,35-49,F,QC,Quebec,Both,Clinic Nurse
+PT01523,35-49,F,MB,West,Private,Specialist
+PT01524,50-64,F,AB,West,Private,Specialist
+PT01525,35-49,F,BC,West,Public,Specialist
+PT01526,65+,F,ON,Ontario,Private,Clinic Nurse
+PT01527,35-49,M,ON,Ontario,Private,Specialist
+PT01528,35-49,M,QC,Quebec,Private,Specialist
+PT01529,65+,F,ON,Ontario,Both,Pharmacy
+PT01530,65+,F,ON,Ontario,Public,Specialist
+PT01531,35-49,F,ON,Ontario,Private,Specialist
+PT01532,65+,F,ON,Ontario,Private,Clinic Nurse
+PT01533,50-64,F,QC,Quebec,Private,Self
+PT01534,35-49,F,BC,West,Private,Specialist
+PT01535,65+,F,ON,Ontario,Public,Pharmacy
+PT01536,50-64,M,QC,Quebec,Both,Specialist
+PT01537,35-49,F,AB,West,Private,Pharmacy
+PT01538,50-64,M,BC,West,Public,Specialist
+PT01539,35-49,F,AB,West,Private,Clinic Nurse
+PT01540,18-34,F,QC,Quebec,Private,Specialist
+PT01541,65+,M,AB,West,Both,Self
+PT01542,50-64,F,ON,Ontario,Public,Self
+PT01543,50-64,M,ON,Ontario,Both,Specialist
+PT01544,50-64,M,ON,Ontario,Private,Specialist
+PT01545,50-64,F,QC,Quebec,Private,Clinic Nurse
+PT01546,35-49,F,QC,Quebec,Private,Specialist
+PT01547,65+,F,ON,Ontario,Public,Clinic Nurse
+PT01548,50-64,F,AB,West,None,Clinic Nurse
+PT01549,50-64,F,ON,Ontario,Private,Specialist
+PT01550,35-49,F,ON,Ontario,Both,Specialist
+PT01551,35-49,M,ON,Ontario,Both,Pharmacy
+PT01552,18-34,M,QC,Quebec,Public,Specialist
+PT01553,35-49,F,ON,Ontario,Private,Clinic Nurse
+PT01554,18-34,F,ON,Ontario,Public,Specialist
+PT01555,50-64,M,ON,Ontario,Private,Specialist
+PT01556,65+,M,AB,West,Both,Specialist
+PT01557,35-49,F,SK,West,Public,Specialist
+PT01558,35-49,F,QC,Quebec,None,Clinic Nurse
+PT01559,50-64,M,BC,West,Public,Specialist
+PT01560,18-34,M,AB,West,Public,Clinic Nurse
+PT01561,65+,M,NB,Atlantic,Public,Clinic Nurse
+PT01562,35-49,F,BC,West,Public,Specialist
+PT01563,18-34,F,MB,West,None,Specialist
+PT01564,18-34,F,MB,West,Private,Clinic Nurse
+PT01565,65+,F,AB,West,None,Clinic Nurse
+PT01566,35-49,M,QC,Quebec,Both,Clinic Nurse
+PT01567,50-64,F,ON,Ontario,Both,Specialist
+PT01568,18-34,M,ON,Ontario,Public,Pharmacy
+PT01569,35-49,M,QC,Quebec,Both,Specialist
+PT01570,65+,M,QC,Quebec,Private,Clinic Nurse
+PT01571,18-34,M,QC,Quebec,Public,Specialist
+PT01572,18-34,M,QC,Quebec,Private,Clinic Nurse
+PT01573,50-64,F,QC,Quebec,Private,Specialist
+PT01574,65+,F,AB,West,Private,Clinic Nurse
+PT01575,35-49,F,ON,Ontario,Private,Specialist
+PT01576,18-34,M,ON,Ontario,Private,Clinic Nurse
+PT01577,65+,M,AB,West,Both,Specialist
+PT01578,50-64,F,AB,West,Private,Clinic Nurse
+PT01579,65+,F,NB,Atlantic,Public,Specialist
+PT01580,50-64,F,MB,West,Private,Specialist
+PT01581,50-64,F,MB,West,Public,Clinic Nurse
+PT01582,35-49,M,ON,Ontario,Both,Specialist
+PT01583,35-49,F,QC,Quebec,Private,Specialist
+PT01584,50-64,M,ON,Ontario,Public,Pharmacy
+PT01585,50-64,F,QC,Quebec,None,Pharmacy
+PT01586,65+,F,SK,West,Both,Pharmacy
+PT01587,50-64,F,ON,Ontario,Private,Specialist
+PT01588,35-49,M,QC,Quebec,Public,Specialist
+PT01589,50-64,M,ON,Ontario,Public,Clinic Nurse
+PT01590,50-64,F,ON,Ontario,Private,Specialist
+PT01591,35-49,F,ON,Ontario,Both,Clinic Nurse
+PT01592,65+,M,ON,Ontario,Private,Specialist
+PT01593,50-64,M,NS,Atlantic,Both,Pharmacy
+PT01594,18-34,M,QC,Quebec,Private,Clinic Nurse
+PT01595,50-64,M,AB,West,Private,Specialist
+PT01596,50-64,M,BC,West,None,Specialist
+PT01597,65+,F,ON,Ontario,Both,Specialist
+PT01598,35-49,M,ON,Ontario,Both,Specialist
+PT01599,50-64,F,AB,West,None,Clinic Nurse
+PT01600,35-49,M,ON,Ontario,Private,Specialist
+PT01601,50-64,M,SK,West,Private,Specialist
+PT01602,18-34,M,ON,Ontario,Private,Specialist
+PT01603,65+,F,BC,West,Public,Clinic Nurse
+PT01604,65+,M,AB,West,Private,Specialist
+PT01605,50-64,M,ON,Ontario,None,Specialist
+PT01606,50-64,M,ON,Ontario,Private,Pharmacy
+PT01607,18-34,M,NS,Atlantic,Private,Specialist
+PT01608,50-64,F,ON,Ontario,Private,Specialist
+PT01609,35-49,F,QC,Quebec,Private,Self
+PT01610,50-64,M,QC,Quebec,Private,Specialist
+PT01611,18-34,M,ON,Ontario,Public,Pharmacy
+PT01612,50-64,M,AB,West,Private,Clinic Nurse
+PT01613,35-49,M,AB,West,Public,Clinic Nurse
+PT01614,50-64,F,ON,Ontario,Both,Specialist
+PT01615,50-64,F,AB,West,Public,Specialist
+PT01616,35-49,M,ON,Ontario,Public,Specialist
+PT01617,35-49,F,ON,Ontario,Private,Specialist
+PT01618,65+,M,QC,Quebec,Private,Specialist
+PT01619,50-64,M,NB,Atlantic,Private,Clinic Nurse
+PT01620,18-34,M,ON,Ontario,None,Clinic Nurse
+PT01621,35-49,F,ON,Ontario,Public,Specialist
+PT01622,35-49,M,QC,Quebec,Private,Clinic Nurse
+PT01623,50-64,F,AB,West,Private,Pharmacy
+PT01624,50-64,F,ON,Ontario,Both,Clinic Nurse
+PT01625,18-34,F,QC,Quebec,Public,Clinic Nurse
+PT01626,50-64,F,BC,West,Public,Clinic Nurse
+PT01627,50-64,M,ON,Ontario,Both,Specialist
+PT01628,50-64,M,ON,Ontario,Public,Specialist
+PT01629,18-34,F,ON,Ontario,Public,Pharmacy
+PT01630,35-49,M,QC,Quebec,Private,Clinic Nurse
+PT01631,35-49,F,QC,Quebec,Private,Clinic Nurse
+PT01632,18-34,M,AB,West,None,Self
+PT01633,35-49,M,BC,West,Public,Specialist
+PT01634,18-34,M,BC,West,Private,Specialist
+PT01635,18-34,F,NB,Atlantic,Public,Clinic Nurse
+PT01636,50-64,F,QC,Quebec,Private,Specialist
+PT01637,35-49,F,QC,Quebec,Both,Clinic Nurse
+PT01638,50-64,M,SK,West,Private,Pharmacy
+PT01639,18-34,M,ON,Ontario,Both,Clinic Nurse
+PT01640,50-64,F,BC,West,Public,Specialist
+PT01641,35-49,F,AB,West,Private,Clinic Nurse
+PT01642,65+,M,ON,Ontario,Private,Specialist
+PT01643,50-64,F,QC,Quebec,Both,Pharmacy
+PT01644,35-49,M,ON,Ontario,Private,Specialist
+PT01645,50-64,M,ON,Ontario,Private,Pharmacy
+PT01646,35-49,F,QC,Quebec,Public,Specialist
+PT01647,50-64,F,ON,Ontario,Private,Specialist
+PT01648,18-34,F,AB,West,Private,Specialist
+PT01649,35-49,F,MB,West,Private,Specialist
+PT01650,35-49,M,AB,West,Both,Specialist
+PT01651,65+,M,ON,Ontario,Private,Pharmacy
+PT01652,35-49,F,ON,Ontario,Private,Pharmacy
+PT01653,50-64,F,ON,Ontario,Private,Specialist
+PT01654,35-49,F,ON,Ontario,Private,Clinic Nurse
+PT01655,35-49,F,NS,Atlantic,Private,Pharmacy
+PT01656,35-49,M,QC,Quebec,Private,Pharmacy
+PT01657,65+,M,ON,Ontario,Private,Specialist
+PT01658,65+,M,AB,West,Private,Specialist
+PT01659,18-34,F,QC,Quebec,Both,Pharmacy
+PT01660,50-64,F,ON,Ontario,Private,Specialist
+PT01661,35-49,F,ON,Ontario,Private,Specialist
+PT01662,18-34,M,BC,West,None,Clinic Nurse
+PT01663,50-64,M,AB,West,Both,Specialist
+PT01664,18-34,M,ON,Ontario,Public,Pharmacy
+PT01665,35-49,F,SK,West,Private,Specialist
+PT01666,50-64,F,AB,West,Private,Clinic Nurse
+PT01667,35-49,M,AB,West,Private,Self
+PT01668,65+,F,ON,Ontario,Private,Self
+PT01669,50-64,M,ON,Ontario,Private,Pharmacy
+PT01670,65+,F,AB,West,Public,Pharmacy
+PT01671,50-64,M,ON,Ontario,Private,Specialist
+PT01672,65+,F,BC,West,Public,Self
+PT01673,35-49,M,AB,West,Private,Pharmacy
+PT01674,50-64,F,ON,Ontario,Private,Specialist
+PT01675,50-64,F,AB,West,Both,Specialist
+PT01676,65+,F,SK,West,Both,Specialist
+PT01677,18-34,F,BC,West,Private,Clinic Nurse
+PT01678,50-64,M,QC,Quebec,Public,Clinic Nurse
+PT01679,50-64,M,MB,West,Private,Specialist
+PT01680,35-49,M,QC,Quebec,Private,Specialist
+PT01681,65+,M,BC,West,Public,Clinic Nurse
+PT01682,35-49,M,AB,West,Private,Specialist
+PT01683,18-34,F,BC,West,Private,Self
+PT01684,50-64,M,ON,Ontario,Public,Specialist
+PT01685,35-49,F,ON,Ontario,Private,Specialist
+PT01686,18-34,M,ON,Ontario,Private,Specialist
+PT01687,18-34,F,QC,Quebec,Private,Pharmacy
+PT01688,35-49,M,QC,Quebec,None,Pharmacy
+PT01689,50-64,F,QC,Quebec,Public,Specialist
+PT01690,65+,F,QC,Quebec,Private,Specialist
+PT01691,50-64,F,AB,West,Private,Specialist
+PT01692,18-34,F,SK,West,Public,Specialist
+PT01693,50-64,F,ON,Ontario,Private,Clinic Nurse
+PT01694,65+,F,BC,West,Public,Specialist
+PT01695,50-64,F,BC,West,Public,Specialist
+PT01696,35-49,M,QC,Quebec,Private,Specialist
+PT01697,18-34,F,ON,Ontario,Private,Specialist
+PT01698,65+,M,AB,West,Private,Specialist
+PT01699,65+,F,NS,Atlantic,Private,Specialist
+PT01700,18-34,M,BC,West,Private,Specialist
+PT01701,65+,F,SK,West,Both,Specialist
+PT01702,18-34,F,NB,Atlantic,Private,Specialist
+PT01703,18-34,F,ON,Ontario,Public,Self
+PT01704,50-64,M,BC,West,Public,Specialist
+PT01705,50-64,F,QC,Quebec,Private,Specialist
+PT01706,35-49,F,NB,Atlantic,Private,Specialist
+PT01707,65+,F,ON,Ontario,Private,Clinic Nurse
+PT01708,65+,F,QC,Quebec,Public,Pharmacy
+PT01709,18-34,F,MB,West,Private,Clinic Nurse
+PT01710,50-64,M,ON,Ontario,Public,Clinic Nurse
+PT01711,50-64,F,AB,West,Both,Pharmacy
+PT01712,50-64,M,ON,Ontario,Public,Specialist
+PT01713,65+,F,NB,Atlantic,None,Pharmacy
+PT01714,50-64,F,MB,West,Public,Clinic Nurse
+PT01715,18-34,F,ON,Ontario,Both,Specialist
+PT01716,35-49,F,AB,West,Both,Specialist
+PT01717,65+,F,ON,Ontario,Public,Specialist
+PT01718,65+,M,QC,Quebec,Both,Specialist
+PT01719,18-34,M,BC,West,None,Pharmacy
+PT01720,18-34,F,AB,West,Private,Specialist
+PT01721,50-64,F,ON,Ontario,Public,Clinic Nurse
+PT01722,18-34,M,ON,Ontario,Public,Self
+PT01723,18-34,F,BC,West,Both,Specialist
+PT01724,65+,F,QC,Quebec,Private,Specialist
+PT01725,65+,M,QC,Quebec,Both,Clinic Nurse
+PT01726,65+,F,ON,Ontario,Both,Pharmacy
+PT01727,50-64,F,ON,Ontario,None,Specialist
+PT01728,35-49,F,AB,West,Private,Specialist
+PT01729,65+,M,ON,Ontario,Public,Clinic Nurse
+PT01730,35-49,F,QC,Quebec,Public,Pharmacy
+PT01731,35-49,M,NS,Atlantic,None,Specialist
+PT01732,65+,F,ON,Ontario,None,Specialist
+PT01733,50-64,F,BC,West,Public,Self
+PT01734,65+,F,ON,Ontario,Public,Specialist
+PT01735,18-34,M,AB,West,Private,Specialist
+PT01736,65+,F,BC,West,None,Clinic Nurse
+PT01737,50-64,M,MB,West,Private,Specialist
+PT01738,50-64,F,ON,Ontario,Public,Specialist
+PT01739,65+,F,QC,Quebec,Both,Clinic Nurse
+PT01740,35-49,F,AB,West,Private,Clinic Nurse
+PT01741,50-64,F,ON,Ontario,Private,Specialist
+PT01742,50-64,F,ON,Ontario,Private,Specialist
+PT01743,50-64,M,ON,Ontario,Both,Clinic Nurse
+PT01744,65+,M,NS,Atlantic,Public,Clinic Nurse
+PT01745,50-64,M,BC,West,Private,Pharmacy
+PT01746,18-34,M,BC,West,Public,Clinic Nurse
+PT01747,35-49,F,BC,West,Private,Clinic Nurse
+PT01748,65+,M,QC,Quebec,Both,Pharmacy
+PT01749,65+,F,QC,Quebec,Private,Pharmacy
+PT01750,65+,M,QC,Quebec,Private,Specialist
+PT01751,18-34,M,BC,West,Private,Self
+PT01752,35-49,F,ON,Ontario,Public,Pharmacy
+PT01753,50-64,M,MB,West,Private,Specialist
+PT01754,50-64,M,AB,West,Public,Specialist
+PT01755,18-34,F,ON,Ontario,Private,Clinic Nurse
+PT01756,50-64,M,QC,Quebec,Private,Specialist
+PT01757,18-34,F,ON,Ontario,Private,Clinic Nurse
+PT01758,50-64,F,NB,Atlantic,Private,Specialist
+PT01759,35-49,F,MB,West,None,Specialist
+PT01760,18-34,M,SK,West,Private,Specialist
+PT01761,18-34,F,ON,Ontario,None,Pharmacy
+PT01762,65+,M,ON,Ontario,Private,Specialist
+PT01763,50-64,F,ON,Ontario,Private,Clinic Nurse
+PT01764,65+,F,ON,Ontario,Private,Specialist
+PT01765,35-49,M,ON,Ontario,Private,Specialist
+PT01766,35-49,F,ON,Ontario,Both,Specialist
+PT01767,35-49,M,NB,Atlantic,Public,Specialist
+PT01768,50-64,F,ON,Ontario,Private,Clinic Nurse
+PT01769,35-49,M,ON,Ontario,Public,Clinic Nurse
+PT01770,50-64,M,AB,West,Public,Specialist
+PT01771,65+,F,QC,Quebec,None,Specialist
+PT01772,65+,F,AB,West,None,Clinic Nurse
+PT01773,35-49,F,BC,West,Public,Clinic Nurse
+PT01774,50-64,M,MB,West,Both,Specialist
+PT01775,35-49,M,BC,West,Both,Clinic Nurse
+PT01776,18-34,F,QC,Quebec,Public,Specialist
+PT01777,50-64,F,BC,West,Public,Specialist
+PT01778,50-64,M,QC,Quebec,Private,Clinic Nurse
+PT01779,50-64,F,ON,Ontario,Public,Clinic Nurse
+PT01780,18-34,M,QC,Quebec,None,Pharmacy
+PT01781,65+,M,ON,Ontario,Private,Specialist
+PT01782,65+,F,AB,West,Both,Specialist
+PT01783,35-49,F,ON,Ontario,None,Clinic Nurse
+PT01784,65+,F,ON,Ontario,Private,Specialist
+PT01785,35-49,F,ON,Ontario,Public,Specialist
+PT01786,50-64,M,AB,West,None,Clinic Nurse
+PT01787,65+,M,ON,Ontario,None,Specialist
+PT01788,65+,M,BC,West,Private,Specialist
+PT01789,65+,F,AB,West,Private,Specialist
+PT01790,35-49,F,ON,Ontario,Public,Pharmacy
+PT01791,65+,M,AB,West,Private,Specialist
+PT01792,50-64,F,ON,Ontario,Private,Specialist
+PT01793,18-34,F,ON,Ontario,Private,Specialist
+PT01794,18-34,F,BC,West,Private,Specialist
+PT01795,50-64,M,MB,West,Public,Specialist
+PT01796,50-64,M,ON,Ontario,Public,Clinic Nurse
+PT01797,50-64,F,QC,Quebec,Public,Specialist
+PT01798,65+,M,ON,Ontario,Public,Specialist
+PT01799,50-64,F,QC,Quebec,Private,Specialist
+PT01800,35-49,F,BC,West,Private,Specialist
+PT01801,35-49,F,BC,West,Private,Specialist
+PT01802,50-64,M,BC,West,Private,Clinic Nurse
+PT01803,50-64,F,ON,Ontario,Private,Clinic Nurse
+PT01804,50-64,F,BC,West,Private,Clinic Nurse
+PT01805,50-64,F,BC,West,Private,Specialist
+PT01806,50-64,M,BC,West,Private,Pharmacy
+PT01807,50-64,M,ON,Ontario,Public,Clinic Nurse
+PT01808,65+,F,QC,Quebec,Public,Specialist
+PT01809,18-34,M,QC,Quebec,None,Specialist
+PT01810,50-64,F,ON,Ontario,Both,Clinic Nurse
+PT01811,50-64,F,ON,Ontario,Public,Specialist
+PT01812,18-34,M,QC,Quebec,Private,Specialist
+PT01813,50-64,M,BC,West,Public,Clinic Nurse
+PT01814,50-64,F,ON,Ontario,Private,Specialist
+PT01815,50-64,F,AB,West,Private,Self
+PT01816,65+,F,QC,Quebec,Private,Specialist
+PT01817,35-49,F,AB,West,Private,Specialist
+PT01818,35-49,M,QC,Quebec,Private,Specialist
+PT01819,35-49,M,QC,Quebec,Public,Specialist
+PT01820,35-49,F,BC,West,Both,Pharmacy
+PT01821,50-64,M,SK,West,Public,Pharmacy
+PT01822,65+,M,QC,Quebec,Public,Pharmacy
+PT01823,50-64,F,QC,Quebec,Public,Specialist
+PT01824,18-34,F,QC,Quebec,Private,Specialist
+PT01825,35-49,M,BC,West,Public,Specialist
+PT01826,18-34,F,ON,Ontario,Public,Specialist
+PT01827,50-64,M,QC,Quebec,Private,Pharmacy
+PT01828,35-49,F,QC,Quebec,Private,Specialist
+PT01829,50-64,M,SK,West,None,Specialist
+PT01830,65+,F,QC,Quebec,Public,Specialist
+PT01831,50-64,M,QC,Quebec,Private,Clinic Nurse
+PT01832,35-49,M,NS,Atlantic,Public,Specialist
+PT01833,35-49,F,QC,Quebec,Private,Clinic Nurse
+PT01834,50-64,M,ON,Ontario,Private,Clinic Nurse
+PT01835,50-64,M,ON,Ontario,Private,Pharmacy
+PT01836,18-34,F,ON,Ontario,Private,Specialist
+PT01837,65+,F,ON,Ontario,Public,Specialist
+PT01838,50-64,M,QC,Quebec,Private,Specialist
+PT01839,35-49,M,AB,West,Both,Pharmacy
+PT01840,35-49,F,BC,West,Private,Self
+PT01841,35-49,M,ON,Ontario,Public,Clinic Nurse
+PT01842,35-49,F,QC,Quebec,Public,Specialist
+PT01843,35-49,F,ON,Ontario,Public,Specialist
+PT01844,50-64,M,NS,Atlantic,Public,Clinic Nurse
+PT01845,35-49,F,ON,Ontario,None,Specialist
+PT01846,65+,F,BC,West,Public,Clinic Nurse
+PT01847,65+,F,ON,Ontario,Public,Pharmacy
+PT01848,35-49,F,BC,West,Public,Specialist
+PT01849,18-34,F,QC,Quebec,Private,Specialist
+PT01850,50-64,M,AB,West,Private,Specialist
+PT01851,65+,F,ON,Ontario,Private,Specialist
+PT01852,65+,M,MB,West,Private,Clinic Nurse
+PT01853,18-34,M,QC,Quebec,Private,Specialist
+PT01854,35-49,F,AB,West,Private,Specialist
+PT01855,18-34,F,AB,West,Public,Specialist
+PT01856,65+,M,NB,Atlantic,Private,Specialist
+PT01857,50-64,F,ON,Ontario,Both,Clinic Nurse
+PT01858,50-64,F,ON,Ontario,Private,Clinic Nurse
+PT01859,50-64,M,ON,Ontario,Public,Specialist
+PT01860,35-49,M,ON,Ontario,Private,Specialist
+PT01861,50-64,M,QC,Quebec,Private,Specialist
+PT01862,18-34,F,NB,Atlantic,Private,Specialist
+PT01863,50-64,F,NB,Atlantic,Public,Specialist
+PT01864,50-64,F,QC,Quebec,Private,Pharmacy
+PT01865,50-64,M,BC,West,None,Specialist
+PT01866,35-49,F,AB,West,Private,Specialist
+PT01867,65+,F,SK,West,Public,Specialist
+PT01868,50-64,F,ON,Ontario,Private,Clinic Nurse
+PT01869,18-34,M,QC,Quebec,Public,Specialist
+PT01870,35-49,M,AB,West,Private,Pharmacy
+PT01871,50-64,F,ON,Ontario,Private,Specialist
+PT01872,35-49,F,QC,Quebec,Private,Pharmacy
+PT01873,18-34,F,NB,Atlantic,Private,Clinic Nurse
+PT01874,18-34,F,NB,Atlantic,Private,Specialist
+PT01875,18-34,F,MB,West,None,Specialist
+PT01876,35-49,F,AB,West,Private,Specialist
+PT01877,50-64,M,ON,Ontario,Private,Pharmacy
+PT01878,18-34,M,ON,Ontario,None,Pharmacy
+PT01879,50-64,M,QC,Quebec,Private,Specialist
+PT01880,35-49,M,QC,Quebec,Private,Specialist
+PT01881,35-49,F,QC,Quebec,Public,Specialist
+PT01882,35-49,F,BC,West,None,Specialist
+PT01883,50-64,F,QC,Quebec,Public,Clinic Nurse
+PT01884,65+,M,BC,West,Private,Specialist
+PT01885,50-64,F,ON,Ontario,None,Specialist
+PT01886,18-34,F,ON,Ontario,Private,Pharmacy
+PT01887,35-49,F,ON,Ontario,None,Clinic Nurse
+PT01888,18-34,F,ON,Ontario,Both,Clinic Nurse
+PT01889,65+,M,AB,West,None,Specialist
+PT01890,18-34,M,QC,Quebec,Private,Pharmacy
+PT01891,65+,F,ON,Ontario,Private,Clinic Nurse
+PT01892,50-64,M,AB,West,Public,Specialist
+PT01893,50-64,F,QC,Quebec,Public,Specialist
+PT01894,65+,F,ON,Ontario,Public,Pharmacy
+PT01895,18-34,F,ON,Ontario,None,Specialist
+PT01896,50-64,M,ON,Ontario,Public,Pharmacy
+PT01897,18-34,M,BC,West,Private,Clinic Nurse
+PT01898,65+,F,ON,Ontario,Private,Clinic Nurse
+PT01899,50-64,M,ON,Ontario,Private,Clinic Nurse
+PT01900,18-34,F,ON,Ontario,Private,Pharmacy
+PT01901,65+,F,QC,Quebec,Private,Specialist
+PT01902,18-34,M,ON,Ontario,Both,Specialist
+PT01903,18-34,M,AB,West,Public,Clinic Nurse
+PT01904,65+,M,ON,Ontario,Public,Specialist
+PT01905,35-49,M,QC,Quebec,Private,Clinic Nurse
+PT01906,65+,F,QC,Quebec,Public,Clinic Nurse
+PT01907,50-64,M,QC,Quebec,Both,Specialist
+PT01908,50-64,M,ON,Ontario,Both,Clinic Nurse
+PT01909,35-49,F,AB,West,Public,Specialist
+PT01910,18-34,F,MB,West,Both,Pharmacy
+PT01911,65+,M,ON,Ontario,Public,Specialist
+PT01912,18-34,F,ON,Ontario,Private,Clinic Nurse
+PT01913,50-64,F,MB,West,Both,Pharmacy
+PT01914,35-49,M,QC,Quebec,Private,Specialist
+PT01915,35-49,M,ON,Ontario,Private,Specialist
+PT01916,50-64,M,ON,Ontario,Private,Specialist
+PT01917,65+,M,BC,West,Public,Clinic Nurse
+PT01918,50-64,F,BC,West,Public,Specialist
+PT01919,65+,M,QC,Quebec,Public,Specialist
+PT01920,35-49,F,NS,Atlantic,Private,Pharmacy
+PT01921,35-49,M,QC,Quebec,Private,Specialist
+PT01922,18-34,F,ON,Ontario,Both,Specialist
+PT01923,50-64,M,QC,Quebec,Private,Clinic Nurse
+PT01924,35-49,M,ON,Ontario,None,Specialist
+PT01925,50-64,M,ON,Ontario,Private,Specialist
+PT01926,18-34,F,ON,Ontario,Public,Self
+PT01927,65+,F,ON,Ontario,Public,Clinic Nurse
+PT01928,65+,F,BC,West,Both,Specialist
+PT01929,65+,F,ON,Ontario,Private,Clinic Nurse
+PT01930,18-34,M,QC,Quebec,None,Specialist
+PT01931,65+,F,BC,West,Public,Specialist
+PT01932,35-49,F,BC,West,Public,Clinic Nurse
+PT01933,35-49,F,AB,West,Public,Specialist
+PT01934,35-49,F,AB,West,Private,Specialist
+PT01935,35-49,M,BC,West,Public,Pharmacy
+PT01936,50-64,F,ON,Ontario,Private,Specialist
+PT01937,35-49,F,QC,Quebec,Private,Specialist
+PT01938,35-49,F,QC,Quebec,Public,Specialist
+PT01939,50-64,F,ON,Ontario,Public,Clinic Nurse
+PT01940,65+,M,ON,Ontario,Private,Clinic Nurse
+PT01941,50-64,F,ON,Ontario,Private,Pharmacy
+PT01942,50-64,F,QC,Quebec,Private,Specialist
+PT01943,18-34,M,QC,Quebec,Private,Clinic Nurse
+PT01944,65+,F,ON,Ontario,Public,Clinic Nurse
+PT01945,18-34,M,AB,West,Private,Specialist
+PT01946,35-49,F,SK,West,Both,Specialist
+PT01947,18-34,M,ON,Ontario,Private,Pharmacy
+PT01948,50-64,F,SK,West,Private,Specialist
+PT01949,35-49,F,ON,Ontario,Both,Clinic Nurse
+PT01950,50-64,M,SK,West,Private,Specialist
+PT01951,35-49,M,NS,Atlantic,Private,Specialist
+PT01952,35-49,M,ON,Ontario,None,Self
+PT01953,35-49,M,AB,West,None,Pharmacy
+PT01954,18-34,F,NB,Atlantic,Public,Specialist
+PT01955,35-49,M,MB,West,Private,Clinic Nurse
+PT01956,50-64,M,NB,Atlantic,Public,Specialist
+PT01957,50-64,F,QC,Quebec,None,Clinic Nurse
+PT01958,18-34,F,ON,Ontario,None,Specialist
+PT01959,50-64,F,AB,West,Private,Specialist
+PT01960,35-49,M,BC,West,Private,Specialist
+PT01961,18-34,F,BC,West,Private,Specialist
+PT01962,18-34,F,QC,Quebec,Private,Specialist
+PT01963,50-64,M,QC,Quebec,Public,Specialist
+PT01964,35-49,M,ON,Ontario,Private,Self
+PT01965,50-64,F,BC,West,Private,Specialist
+PT01966,35-49,M,ON,Ontario,Private,Specialist
+PT01967,50-64,F,BC,West,Public,Specialist
+PT01968,35-49,M,AB,West,Private,Clinic Nurse
+PT01969,50-64,F,QC,Quebec,Private,Specialist
+PT01970,65+,F,QC,Quebec,Private,Specialist
+PT01971,35-49,M,ON,Ontario,None,Clinic Nurse
+PT01972,18-34,F,NS,Atlantic,Private,Specialist
+PT01973,50-64,F,BC,West,Public,Self
+PT01974,65+,F,ON,Ontario,Private,Specialist
+PT01975,65+,M,ON,Ontario,Private,Clinic Nurse
+PT01976,35-49,M,ON,Ontario,Private,Specialist
+PT01977,50-64,M,QC,Quebec,Private,Clinic Nurse
+PT01978,35-49,M,NS,Atlantic,Private,Pharmacy
+PT01979,18-34,M,BC,West,Public,Specialist
+PT01980,50-64,F,ON,Ontario,Public,Specialist
+PT01981,50-64,F,AB,West,Private,Specialist
+PT01982,50-64,M,ON,Ontario,Private,Specialist
+PT01983,65+,M,AB,West,Public,Self
+PT01984,35-49,M,ON,Ontario,Private,Clinic Nurse
+PT01985,50-64,M,BC,West,Private,Clinic Nurse
+PT01986,35-49,F,SK,West,Private,Self
+PT01987,18-34,M,ON,Ontario,Private,Pharmacy
+PT01988,35-49,M,BC,West,Private,Pharmacy
+PT01989,65+,M,NB,Atlantic,None,Specialist
+PT01990,50-64,M,ON,Ontario,None,Specialist
+PT01991,18-34,M,ON,Ontario,None,Specialist
+PT01992,50-64,M,BC,West,Private,Specialist
+PT01993,65+,F,ON,Ontario,Private,Specialist
+PT01994,65+,M,ON,Ontario,Private,Specialist
+PT01995,50-64,F,QC,Quebec,Private,Specialist
+PT01996,35-49,F,AB,West,Private,Specialist
+PT01997,50-64,F,ON,Ontario,Private,Specialist
+PT01998,65+,F,ON,Ontario,Private,Specialist
+PT01999,65+,F,AB,West,Private,Specialist
+PT02000,65+,M,QC,Quebec,Private,Specialist

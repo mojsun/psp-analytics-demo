@@ -1,0 +1,5 @@
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+*.pbix.bak
+.DS_Store
+__pycache__/

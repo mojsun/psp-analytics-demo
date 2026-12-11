@@ -1,0 +1,72 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "80d3e9804648b51f29c2",
+  "position": {
+    "x": 402.35786834206715,
+    "y": 593.02264212734758,
+    "z": 9,
+    "height": 84.640371229698374,
+    "width": 169.28074245939675,
+    "tabOrder": 9
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_patient"
+                    }
+                  },
+                  "Property": "payer_type"
+                }
+              },
+              "queryRef": "dim_patient.payer_type",
+              "nativeQueryRef": "payer_type",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Dropdown'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "9be8f89647b2e3fcaac1",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_patient"
+              }
+            },
+            "Property": "payer_type"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}

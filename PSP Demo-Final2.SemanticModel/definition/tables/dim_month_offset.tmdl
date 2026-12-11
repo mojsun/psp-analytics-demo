@@ -1,0 +1,26 @@
+table dim_month_offset
+	lineageTag: 9b3f13bf-296a-4d0a-abd8-c2bdf07b623c
+
+	column month_offset
+		dataType: int64
+		formatString: 0
+		lineageTag: a61692ff-7f86-4501-a022-425bd31763ca
+		summarizeBy: sum
+		sourceColumn: month_offset
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_month_offset = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\26lc10\Desktop\MMA\pspsync\psp-demo\psp-demo\data\dim_month_offset.csv"),[Delimiter=",", Columns=1, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"month_offset", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

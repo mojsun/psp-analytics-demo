@@ -1,0 +1,262 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "4524f304f5d57300d88a",
+  "position": {
+    "x": 650.39443155452432,
+    "y": 420.23201856148489,
+    "z": 3,
+    "height": 228.67749419953594,
+    "width": 592.48259860788858,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_patient_journey"
+                    }
+                  },
+                  "Property": "reimbursement_status"
+                }
+              },
+              "queryRef": "fact_patient_journey.reimbursement_status",
+              "nativeQueryRef": "reimbursement_status",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_patient_journey"
+                    }
+                  },
+                  "Property": "Support Type"
+                }
+              },
+              "queryRef": "fact_patient_journey.Support Type",
+              "nativeQueryRef": "Support Type",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Reimbursement Decisions"
+                }
+              },
+              "queryRef": "_Measures.Reimbursement Decisions",
+              "nativeQueryRef": "Reimbursement Decisions"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Therapy Starts"
+                }
+              },
+              "queryRef": "_Measures.Therapy Starts",
+              "nativeQueryRef": "Therapy Starts"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Start Rate After Decision %"
+                }
+              },
+              "queryRef": "_Measures.Start Rate After Decision %",
+              "nativeQueryRef": "Start Rate After Decision %"
+            }
+          ]
+        }
+      }
+    },
+    "expansionStates": [
+      {
+        "roles": [
+          "Rows"
+        ],
+        "levels": [
+          {
+            "queryRefs": [
+              "fact_patient_journey.reimbursement_status"
+            ],
+            "isCollapsed": true,
+            "identityKeys": [
+              {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_patient_journey"
+                    }
+                  },
+                  "Property": "reimbursement_status"
+                }
+              }
+            ],
+            "isPinned": true
+          },
+          {
+            "queryRefs": [
+              "fact_patient_journey.Support Type"
+            ],
+            "isCollapsed": true,
+            "isPinned": true
+          }
+        ],
+        "root": {
+          "children": [
+            {
+              "identityValues": [
+                {
+                  "Literal": {
+                    "Value": "'Approved'"
+                  }
+                }
+              ],
+              "isToggled": true
+            },
+            {
+              "identityValues": [
+                {
+                  "Literal": {
+                    "Value": "'Denied'"
+                  }
+                }
+              ],
+              "isToggled": true
+            }
+          ]
+        }
+      }
+    ],
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Does copay support help patients start?'"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "acb267423733602751c8",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_patient_journey"
+              }
+            },
+            "Property": "reimbursement_status"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "f5f886ab3bfce58d34a1",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_patient_journey"
+              }
+            },
+            "Property": "Support Type"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "fd1e15e243a1e9679620",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Reimbursement Decisions"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "2e0b589ef663fe055fd2",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Therapy Starts"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "05a1a8effc117a3bccbc",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Start Rate After Decision %"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

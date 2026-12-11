@@ -1,0 +1,42 @@
+table dim_case_manager
+	lineageTag: 740b9841-86a5-4492-90ea-03decdec5862
+
+	column case_manager_id
+		dataType: string
+		lineageTag: 1097772c-aee2-49cb-90ae-e1187342b1a1
+		summarizeBy: none
+		sourceColumn: case_manager_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column case_manager_name
+		dataType: string
+		lineageTag: 9b297176-ca28-46ec-8c34-c259123b5a1a
+		summarizeBy: none
+		sourceColumn: case_manager_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: string
+		lineageTag: 6866068c-6d41-4009-9a8c-aa88f9482a6c
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_case_manager = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\26lc10\Desktop\MMA\pspsync\psp-demo\psp-demo\data\dim_case_manager.csv"),[Delimiter=",", Columns=3, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}, {"Column2", type text}, {"Column3", type text}}),
+				    #"Promoted Headers" = Table.PromoteHeaders(#"Changed Type", [PromoteAllScalars=true]),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Promoted Headers",{{"case_manager_id", type text}, {"case_manager_name", type text}, {"region", type text}})
+				in
+				    #"Changed Type1"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

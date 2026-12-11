@@ -1,0 +1,69 @@
+table fact_case_activity
+	lineageTag: 0363a90d-69a6-4d4d-ac36-8d964dcf1c57
+
+	column activity_id
+		dataType: string
+		lineageTag: 3f46f2b3-0207-4968-a97c-7b1905a519d1
+		summarizeBy: none
+		sourceColumn: activity_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column patient_id
+		dataType: string
+		lineageTag: 25f7974c-3a2d-46ee-aef6-d6eb27c55509
+		summarizeBy: none
+		sourceColumn: patient_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column case_manager_id
+		dataType: string
+		lineageTag: 4526fd15-dba9-42bf-9624-83dfb12f3981
+		summarizeBy: none
+		sourceColumn: case_manager_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column activity_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 95296543-c816-4943-b0dc-bbad41cf2430
+		summarizeBy: none
+		sourceColumn: activity_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column activity_type
+		dataType: string
+		lineageTag: d8ecedcf-8d72-4aeb-91c2-40f2e3105b0e
+		summarizeBy: none
+		sourceColumn: activity_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column duration_min
+		dataType: int64
+		formatString: 0
+		lineageTag: b4e2af5a-ae11-44f7-8297-d9e12577645d
+		summarizeBy: sum
+		sourceColumn: duration_min
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_case_activity = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\26lc10\Desktop\MMA\pspsync\psp-demo\psp-demo\data\fact_case_activity.csv"),[Delimiter=",", Columns=6, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"activity_id", type text}, {"patient_id", type text}, {"case_manager_id", type text}, {"activity_date", type date}, {"activity_type", type text}, {"duration_min", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,138 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 690,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 50,
+            "y": 494.81327512661164
+          },
+          "nodeIndex": "dim_case_manager",
+          "nodeLineageTag": "740b9841-86a5-4492-90ea-03decdec5862",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 922.27154574910026,
+            "y": 314.86340694417538
+          },
+          "nodeIndex": "dim_date",
+          "nodeLineageTag": "3f2eb4cc-5a73-4711-ac3f-e7ba5a70e2e6",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 7
+        },
+        {
+          "location": {
+            "x": 1206.2715457491004,
+            "y": 386.86340694417538
+          },
+          "nodeIndex": "dim_month_offset",
+          "nodeLineageTag": "9b3f13bf-296a-4d0a-abd8-c2bdf07b623c",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 420.38006716183634,
+            "y": -50
+          },
+          "nodeIndex": "dim_patient",
+          "nodeLineageTag": "b0abe6df-abd3-429d-b39a-44ed1b1e805b",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 688.27154574910014,
+            "y": 253.99671605667749
+          },
+          "nodeIndex": "dim_program",
+          "nodeLineageTag": "a01e9be2-da6b-4bc6-8e58-89fc6921410a",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 453.41707754392496,
+            "y": 603.72681388835076
+          },
+          "nodeIndex": "fact_case_activity",
+          "nodeLineageTag": "0363a90d-69a6-4d4d-ac36-8d964dcf1c57",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 339.8949938766267,
+            "y": 252.13040248174525
+          },
+          "nodeIndex": "fact_patient_journey",
+          "nodeLineageTag": "161f35a4-be98-41d6-aa87-19d48a025076",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 1440.2715457491004,
+            "y": 338.86340694417538
+          },
+          "nodeIndex": "Funnel Stage",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1674.2715457491004,
+            "y": 386.86340694417538
+          },
+          "nodeIndex": "_Measures",
+          "nodeLineageTag": "45af5830-7e17-4e91-a8ed-d138fafb2ad2",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 70,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

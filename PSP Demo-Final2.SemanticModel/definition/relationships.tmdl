@@ -1,0 +1,53 @@
+relationship a94369f0-030b-4e03-9970-539277d320ca
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fact_patient_journey.enrolment_date
+	toColumn: LocalDateTable_825b43a4-2f66-4b9f-b304-8ca626317e6e.Date
+
+relationship ba5c8500-575c-4ab9-9d0a-0f78fa5b2e27
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fact_patient_journey.bi_complete_date
+	toColumn: LocalDateTable_f6134eb9-73ea-41be-840a-4be5edd2af16.Date
+
+relationship 424fdbda-9c02-48ae-be17-c72b47f28c57
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fact_patient_journey.reimbursement_decision_date
+	toColumn: LocalDateTable_9799a6e7-0b40-4895-a8c7-0f72bab63ecb.Date
+
+relationship 96dfcd5a-3213-4ee8-b054-9e16e250e720
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fact_patient_journey.discontinuation_date
+	toColumn: LocalDateTable_c5d122a9-03d0-4693-a0ec-b60050ab0a7e.Date
+
+relationship AutoDetected_2b5c7a49-dc7c-480e-9124-b338f2ea412e
+	fromColumn: fact_patient_journey.program_id
+	toColumn: dim_program.program_id
+
+relationship AutoDetected_42dc3cf5-8a65-4d79-b629-6d0212241803
+	fromColumn: fact_patient_journey.case_manager_id
+	toColumn: dim_case_manager.case_manager_id
+
+relationship 652952fe-bc60-19b3-5fc9-4d223abb0ff9
+	fromColumn: fact_patient_journey.patient_id
+	toColumn: dim_patient.patient_id
+
+relationship bc09e982-1719-fc54-59f4-fc64d8e882d7
+	fromColumn: fact_case_activity.patient_id
+	toColumn: dim_patient.patient_id
+
+relationship 718cbfb9-cc98-61eb-24a4-2f30a340578c
+	fromColumn: fact_case_activity.case_manager_id
+	toColumn: dim_case_manager.case_manager_id
+
+relationship 29f972d2-0628-e6a4-5510-0738035094cd
+	fromColumn: fact_patient_journey.referral_date
+	toColumn: dim_date.date
+
+relationship d2e52123-3ae1-bef7-870e-7bbccc038f0e
+	fromColumn: fact_case_activity.activity_date
+	toColumn: dim_date.date
+
+relationship 0527d211-e819-3c0a-7764-0ac54f23d702
+	isActive: false
+	fromColumn: fact_patient_journey.therapy_start_date
+	toColumn: dim_date.date
+
